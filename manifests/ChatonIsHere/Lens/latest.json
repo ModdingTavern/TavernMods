@@ -2,23 +2,9 @@
   "manifest_version": 2,
   "id": "ChatonIsHere.Lens",
   "name": "Lens",
-  "version": "26.12.1",
-  "author": "ChatonIsHere",
+  "version": "26.12.3",
   "description": "Graphics settings for playing A Township Tale on PC VR at a higher frame rate (MelonLoader). Started as a fork of CircuitLord's FastTale.",
-  "icons": [
-    {
-      "size": 128,
-      "url": "https://raw.githubusercontent.com/ChatonIsHere/Lens/7374d2a1fc8eab28d37d238f9e463f5408200819/assets/badge-128.png"
-    },
-    {
-      "size": 256,
-      "url": "https://raw.githubusercontent.com/ChatonIsHere/Lens/7374d2a1fc8eab28d37d238f9e463f5408200819/assets/badge-256.png"
-    },
-    {
-      "size": 512,
-      "url": "https://raw.githubusercontent.com/ChatonIsHere/Lens/7374d2a1fc8eab28d37d238f9e463f5408200819/assets/badge-512.png"
-    }
-  ],
+  "changelog": "- **Auto quality:** press it on the tablet (or set `AutoQuality = true`) and stand somewhere busy. Lens adds savings one at a time, the least noticeable first, keeps only those that help, and stops once the headset holds full rate. Undo puts back what you had.\n- **Experimental looks** (`[LensExperimental]`, off until `Enabled = true`): the game's own ambient occlusion, sky light on shaded walls, contrast, vibrance and soft particles, with subtle, balanced and rich presets on the tablet. None of it brightens anything or thins fog.\n- The Overview Camera is off by default in VR, a saving you can't see.\n- The tablet app is now in the shared Dox Box bubble (the golden swirl).",
   "parity_required": false,
   "dependencies": {},
   "artifacts": [
@@ -26,8 +12,8 @@
       "targets": [
         "client_windows"
       ],
-      "download_url": "https://github.com/ChatonIsHere/Lens/releases/download/v26.12.1/Lens.dll",
-      "sha256": "7bc756331bc49a1f2362bdad9f100a830eccae277140cd799b374d67d5813ac1",
+      "download_url": "https://github.com/ChatonIsHere/Lens/releases/download/v26.12.3/Lens.dll",
+      "sha256": "91da342da73d224321c8a24d616b59d1eeb7ed449763a0f029a2dc9c0f1709d2",
       "package": "dll",
       "library_dependencies": []
     }

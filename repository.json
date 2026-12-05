@@ -256,26 +256,14 @@
         "name": "Lens",
         "author": "ChatonIsHere",
         "description": "Graphics settings for playing A Township Tale on PC VR at a higher frame rate (MelonLoader). Started as a fork of CircuitLord's FastTale.",
-        "icons": [
-          {
-            "size": 128,
-            "url": "https://raw.githubusercontent.com/ChatonIsHere/Lens/7374d2a1fc8eab28d37d238f9e463f5408200819/assets/badge-128.png"
-          },
-          {
-            "size": 256,
-            "url": "https://raw.githubusercontent.com/ChatonIsHere/Lens/7374d2a1fc8eab28d37d238f9e463f5408200819/assets/badge-256.png"
-          },
-          {
-            "size": 512,
-            "url": "https://raw.githubusercontent.com/ChatonIsHere/Lens/7374d2a1fc8eab28d37d238f9e463f5408200819/assets/badge-512.png"
-          }
-        ],
         "parity_required": false,
         "targets": [
           "client_windows"
         ],
+        "changelog": "- **Auto quality:** press it on the tablet (or set `AutoQuality = true`) and stand somewhere busy. Lens adds savings one at a time, the least noticeable first, keeps only those that help, and stops once the headset holds full rate. Undo puts back what you had.\n- **Experimental looks** (`[LensExperimental]`, off until `Enabled = true`): the game's own ambient occlusion, sky light on shaded walls, contrast, vibrance and soft particles, with subtle, balanced and rich presets on the tablet. None of it brightens anything or thins fog.\n- The Overview Camera is off by default in VR, a saving you can't see.\n- The tablet app is now in the shared Dox Box bubble (the golden swirl).",
         "versions": [
-          "26.12.1"
+          "26.12.1",
+          "26.12.3"
         ]
       }
     },
