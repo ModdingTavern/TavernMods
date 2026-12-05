@@ -480,6 +480,20 @@
         ]
       }
     },
+    "MrDuckTheFifth.Audible": {
+      "1": {
+        "name": "Audible",
+        "author": "MrDuckTheFifth",
+        "description": "A mod for A Township Tale which mimics Minecraft's ambient soundtrack system, allowing the user to supply their own .wav files to play in certain appropriate ar",
+        "parity_required": false,
+        "targets": [
+          "client_windows"
+        ],
+        "versions": [
+          "1.0.0"
+        ]
+      }
+    },
     "MrDuckTheFifth.SyncLib": {
       "1": {
         "name": "SyncLib",
@@ -553,6 +567,26 @@
         ],
         "versions": [
           "0.2.5"
+        ]
+      }
+    },
+    "calebv2.TownRain": {
+      "1": {
+        "name": "Town Rain",
+        "author": "calebv2",
+        "description": "Server-synchronized rain and snow for A Township Tale",
+        "parity_required": false,
+        "targets": [
+          "client_windows",
+          "server"
+        ],
+        "scenes": [
+          "normal",
+          "quest"
+        ],
+        "versions": [
+          "1.5.3",
+          "1.6.0"
         ]
       }
     }

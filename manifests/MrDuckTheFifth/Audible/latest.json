@@ -1,0 +1,20 @@
+{
+  "manifest_version": 2,
+  "id": "MrDuckTheFifth.Audible",
+  "name": "Audible",
+  "version": "1.0.0",
+  "description": "A mod for A Township Tale which mimics Minecraft's ambient soundtrack system, allowing the user to supply their own .wav files to play in certain appropriate ar",
+  "parity_required": false,
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows"
+      ],
+      "download_url": "https://github.com/MrDuckTheFifth/Audible/releases/download/1.0.0/Audible.dll",
+      "sha256": "e46f8f8f01d2d238b50663ac2d43d47a4725053bae97ac80be0202b26d702fff",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}
