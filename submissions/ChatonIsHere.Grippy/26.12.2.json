@@ -1,0 +1,22 @@
+{
+  "manifest_version": 2,
+  "id": "ChatonIsHere.Grippy",
+  "name": "Grippy",
+  "version": "26.12.2",
+  "description": "Sliding grip for A Township Tale: hold a button and what you hold slides along its handle (client-only MelonLoader mod)",
+  "changelog": "- Smoother slides: they run in the game's physics step and move the item by velocity instead of jumping it every frame. The grip is synced to the server while you slide.\n- New `Mode` setting. **Hand** (the default) runs your hand along the handle while the item stays put; **Gravity** is the old slide.\n- Two-handed slides follow the controller every frame.\n- The tablet app is now in the shared Dox Box bubble (the golden swirl).",
+  "parity_required": true,
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows",
+        "server"
+      ],
+      "download_url": "https://github.com/ChatonIsHere/Grippy/releases/download/v26.12.2/Grippy.dll",
+      "sha256": "284c7384537cda88fd1c3b41bea09b7d24ae21512cc771d4d42d9a0e2681638f",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}
