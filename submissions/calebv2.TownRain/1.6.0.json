@@ -1,0 +1,25 @@
+{
+  "manifest_version": 2,
+  "id": "calebv2.TownRain",
+  "name": "Town Rain",
+  "version": "1.6.0",
+  "description": "Server-synchronized rain and snow for A Township Tale",
+  "parity_required": false,
+  "scenes": [
+    "normal",
+    "quest"
+  ],
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows",
+        "server"
+      ],
+      "download_url": "https://github.com/calebv2/TownRain/releases/download/v1.6.0/TownRain.dll",
+      "sha256": "0a7880ae538a99f6b69e8a13f394a3224f35a0098ee45e5f438012165069388e",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}
