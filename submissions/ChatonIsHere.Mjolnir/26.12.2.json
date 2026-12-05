@@ -1,0 +1,32 @@
+{
+  "manifest_version": 2,
+  "id": "ChatonIsHere.Mjolnir",
+  "name": "Mjolnir",
+  "version": "26.12.2",
+  "description": "Bind a hammer to yourself through the Forging skills, throw it and call it back to your hand. With the Thor skill it carries lightning.",
+  "parity_required": true,
+  "dependencies": {
+    "CG-Nik.CustomSkillsAPI": "5.0.0",
+    "ChatonIsHere.Runeworks": "26.12.1"
+  },
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows"
+      ],
+      "download_url": "https://github.com/ChatonIsHere/Mjolnir/releases/download/v26.12.2/Mjolnir.Client.dll",
+      "sha256": "bd0aeeff791ed63e0f98797a266eb6fc8cbfae7f41cc2eab82d1b627927a4aa9",
+      "package": "dll",
+      "library_dependencies": []
+    },
+    {
+      "targets": [
+        "server"
+      ],
+      "download_url": "https://github.com/ChatonIsHere/Mjolnir/releases/download/v26.12.2/Mjolnir.Server.dll",
+      "sha256": "32b6a20582a8fb0bd63cdec6ebb25a9afe9f7a0fd3451d61088cf99400cea750",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}
