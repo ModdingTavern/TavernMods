@@ -1,0 +1,32 @@
+{
+  "manifest_version": 2,
+  "id": "ChatonIsHere.Heimdall",
+  "name": "Heimdall",
+  "version": "26.12.3",
+  "description": "A voice assistant for A Township Tale server admins: say \"Heimdall\" and what you want, and it does it and answers out loud.",
+  "changelog": "- **Off until you turn it on, on each PC:** press **Heimdall is off** on the tablet, or set `On = true`. While it's off, nothing listens and the mic stays closed.\n- **Look up at the sky and speak** (`SkyLook`, off by default).\n- **Choices** are asked out loud as well as shown on the tablet. Answer either way and the other one goes away.\n- Coughs, clicks, single stray words and talk that isn't meant for Heimdall are ignored. The tablet shows what was ignored.\n- **Better at names:** it knows the names players and the wiki use, and words speech gets wrong (\"valium\" means Valyan). Add your own with `Aliases`.\n- **Optional self-hosted model:** set `LocalEndpoint` to an Ollama server, and Gemini hands each request to it, with every item, command and place in its context.\n- **New admin commands:** `heimdall say` (a line on screen for everyone, and in Heimdall's voice for players with the client) and `heimdall skill` (give a skill by name, with whatever it needs first).\n- **Bifrost commands for other mods:** `bifrost-status`, `-send`, `-back` and `-keep`, used by Runeforged's Hofund. Opening a bridge that's already open restarts its timers.\n- **Your own Bifrost:** the pointing hand is the one held out or up, and the laser is wider.\n- Asks for Mjolnir, Stormbreaker, Gungnir or Hofund go through Runeforged.\n- The tablet app is now in the shared Dox Box bubble (the golden swirl).",
+  "parity_required": true,
+  "dependencies": {
+    "ChatonIsHere.Runeworks": "26.12.1"
+  },
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows"
+      ],
+      "download_url": "https://github.com/ChatonIsHere/Heimdall/releases/download/v26.12.3/Heimdall.Client.dll",
+      "sha256": "3aa94620d025e73e15925f23b8343a08399c9f94cc4b7da507e5784641dfa577",
+      "package": "dll",
+      "library_dependencies": []
+    },
+    {
+      "targets": [
+        "server"
+      ],
+      "download_url": "https://github.com/ChatonIsHere/Heimdall/releases/download/v26.12.3/Heimdall.Server.dll",
+      "sha256": "ac07a71558434497faebd0b3a97b05f87385698577ae86cb94a1f34d0e51ae56",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}
