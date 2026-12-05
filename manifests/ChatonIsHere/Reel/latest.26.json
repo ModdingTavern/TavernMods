@@ -2,23 +2,9 @@
   "manifest_version": 2,
   "id": "ChatonIsHere.Reel",
   "name": "Reel",
-  "version": "26.12.1",
-  "author": "ChatonIsHere",
+  "version": "26.12.2",
   "description": "Film and photograph A Township Tale from cameras of your own: placed, circling you, following another player, or set by a console command.",
-  "icons": [
-    {
-      "size": 128,
-      "url": "https://raw.githubusercontent.com/ChatonIsHere/Reel/7defed4f30f308f41ff2f82f46df02888c7cafda/assets/badge-128.png"
-    },
-    {
-      "size": 256,
-      "url": "https://raw.githubusercontent.com/ChatonIsHere/Reel/7defed4f30f308f41ff2f82f46df02888c7cafda/assets/badge-256.png"
-    },
-    {
-      "size": 512,
-      "url": "https://raw.githubusercontent.com/ChatonIsHere/Reel/7defed4f30f308f41ff2f82f46df02888c7cafda/assets/badge-512.png"
-    }
-  ],
+  "changelog": "- Other players no longer come out in a T-pose in shots your own view isn't facing: their bodies keep animating while Reel films or replay is on.\n- The tablet app is now in the shared Dox Box bubble (the golden swirl).",
   "parity_required": false,
   "dependencies": {},
   "artifacts": [
@@ -26,8 +12,8 @@
       "targets": [
         "client_windows"
       ],
-      "download_url": "https://github.com/ChatonIsHere/Reel/releases/download/v26.12.1/Reel.Client.dll",
-      "sha256": "b344fde6c2b3dccda32c0b77357e180a6a6ced6ba89672461195c9fc36913eaa",
+      "download_url": "https://github.com/ChatonIsHere/Reel/releases/download/v26.12.2/Reel.Client.dll",
+      "sha256": "e7daec6403578731872f839834027ab4097c5532ece575887313cfa82c72bb49",
       "package": "dll",
       "library_dependencies": []
     },
@@ -35,8 +21,8 @@
       "targets": [
         "server"
       ],
-      "download_url": "https://github.com/ChatonIsHere/Reel/releases/download/v26.12.1/Reel.Server.dll",
-      "sha256": "116bff7a9f2bf4552b95a4ac907ccc3f4e0e955a92ddab3bc317e02cab2e0a72",
+      "download_url": "https://github.com/ChatonIsHere/Reel/releases/download/v26.12.2/Reel.Server.dll",
+      "sha256": "10af51bc76a687543e7ff77eb0a023c90c9e17346af846bad60a275ead33bf68",
       "package": "dll",
       "library_dependencies": []
     }

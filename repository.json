@@ -210,27 +210,15 @@
         "name": "Grippy",
         "author": "ChatonIsHere",
         "description": "Sliding grip for A Township Tale: hold a button and what you hold slides along its handle (client-only MelonLoader mod)",
-        "icons": [
-          {
-            "size": 128,
-            "url": "https://raw.githubusercontent.com/ChatonIsHere/Grippy/dde9dc46f1dd611d0b715032c1f8a6256ecf286a/assets/badge-128.png"
-          },
-          {
-            "size": 256,
-            "url": "https://raw.githubusercontent.com/ChatonIsHere/Grippy/dde9dc46f1dd611d0b715032c1f8a6256ecf286a/assets/badge-256.png"
-          },
-          {
-            "size": 512,
-            "url": "https://raw.githubusercontent.com/ChatonIsHere/Grippy/dde9dc46f1dd611d0b715032c1f8a6256ecf286a/assets/badge-512.png"
-          }
-        ],
         "parity_required": true,
         "targets": [
           "client_windows",
           "server"
         ],
+        "changelog": "- Smoother slides: they run in the game's physics step and move the item by velocity instead of jumping it every frame. The grip is synced to the server while you slide.\n- New `Mode` setting. **Hand** (the default) runs your hand along the handle while the item stays put; **Gravity** is the old slide.\n- Two-handed slides follow the controller every frame.\n- The tablet app is now in the shared Dox Box bubble (the golden swirl).",
         "versions": [
-          "26.12.1"
+          "26.12.1",
+          "26.12.2"
         ]
       }
     },
@@ -296,27 +284,15 @@
         "name": "Reel",
         "author": "ChatonIsHere",
         "description": "Film and photograph A Township Tale from cameras of your own: placed, circling you, following another player, or set by a console command.",
-        "icons": [
-          {
-            "size": 128,
-            "url": "https://raw.githubusercontent.com/ChatonIsHere/Reel/7defed4f30f308f41ff2f82f46df02888c7cafda/assets/badge-128.png"
-          },
-          {
-            "size": 256,
-            "url": "https://raw.githubusercontent.com/ChatonIsHere/Reel/7defed4f30f308f41ff2f82f46df02888c7cafda/assets/badge-256.png"
-          },
-          {
-            "size": 512,
-            "url": "https://raw.githubusercontent.com/ChatonIsHere/Reel/7defed4f30f308f41ff2f82f46df02888c7cafda/assets/badge-512.png"
-          }
-        ],
         "parity_required": false,
         "targets": [
           "client_windows",
           "server"
         ],
+        "changelog": "- Other players no longer come out in a T-pose in shots your own view isn't facing: their bodies keep animating while Reel films or replay is on.\n- The tablet app is now in the shared Dox Box bubble (the golden swirl).",
         "versions": [
-          "26.12.1"
+          "26.12.1",
+          "26.12.2"
         ]
       }
     },
