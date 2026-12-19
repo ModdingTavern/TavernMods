@@ -502,8 +502,10 @@
           "client_windows",
           "server"
         ],
+        "changelog": "- added ability to set and modify  the thirst stat\r\n-add thirst water command to set how much water gives( can be negative)\r\n-bars now appear on both hands (no icon due to issues with rendering)",
         "versions": [
-          "1.0.3"
+          "1.0.3",
+          "1.1.0"
         ]
       }
     },
