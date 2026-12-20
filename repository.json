@@ -433,6 +433,21 @@
         ]
       }
     },
+    "Circl-NoE.Wardrobe": {
+      "1": {
+        "name": "Wardrobe",
+        "author": "Circl-NoE",
+        "description": "Allows you to use a (theoretically) infinite amount of outfit preset slots",
+        "parity_required": false,
+        "targets": [
+          "client_windows"
+        ],
+        "changelog": "Initial release",
+        "versions": [
+          "1.0.0"
+        ]
+      }
+    },
     "ModdingTavern.TavernEssentials": {
       "0": {
         "name": "TavernEssentials",

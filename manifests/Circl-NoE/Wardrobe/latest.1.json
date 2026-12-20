@@ -1,0 +1,21 @@
+{
+  "manifest_version": 2,
+  "id": "Circl-NoE.Wardrobe",
+  "name": "Wardrobe",
+  "version": "1.0.0",
+  "description": "Allows you to use a (theoretically) infinite amount of outfit preset slots",
+  "changelog": "Initial release",
+  "parity_required": false,
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows"
+      ],
+      "download_url": "https://github.com/Circl-NoE/Wardrobe/releases/download/v1.0.0/Wardrobe.dll",
+      "sha256": "fcb8a383185cfcf2c7073bbaac824e309e075b0605ed9ec98bd0154d584c4372",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}
