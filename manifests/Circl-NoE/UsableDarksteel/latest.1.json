@@ -1,0 +1,32 @@
+{
+  "manifest_version": 2,
+  "id": "Circl-NoE.UsableDarksteel",
+  "name": "Usable Darksteel",
+  "version": "1.0.2",
+  "description": "Allows you to make darksteel in the smelter, use it for weapons, and applies its texture to it",
+  "changelog": "Still v1.0.2, however the quest version does not need CustomRecipesAPI",
+  "parity_required": true,
+  "dependencies": {
+    "Circl-NoE.ATTMateriaLib": "1.5.1"
+  },
+  "artifacts": [
+    {
+      "targets": [
+        "client_android"
+      ],
+      "download_url": "https://github.com/Circl-NoE/UsableDarksteel/releases/download/Quest_Release/UsableDarksteel-Quest.dll",
+      "sha256": "e7388303de711b9482ba7da2135ac16cdc439d341e19654f0e1f41f7bb60a46a",
+      "package": "dll",
+      "library_dependencies": []
+    },
+    {
+      "targets": [
+        "client_windows"
+      ],
+      "download_url": "https://github.com/Circl-NoE/UsableDarksteel/releases/download/Quest_Release/UsableDarksteel.dll",
+      "sha256": "59713a1a3afeede07d39c5c5baff25390bea539de09adf14aab88c033ec42076",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}

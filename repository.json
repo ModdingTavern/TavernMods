@@ -417,6 +417,22 @@
         ]
       }
     },
+    "Circl-NoE.UsableDarksteel": {
+      "1": {
+        "name": "Usable Darksteel",
+        "author": "Circl-NoE",
+        "description": "Allows you to make darksteel in the smelter, use it for weapons, and applies its texture to it",
+        "parity_required": true,
+        "targets": [
+          "client_android",
+          "client_windows"
+        ],
+        "changelog": "Still v1.0.2, however the quest version does not need CustomRecipesAPI",
+        "versions": [
+          "1.0.2"
+        ]
+      }
+    },
     "ModdingTavern.TavernEssentials": {
       "0": {
         "name": "TavernEssentials",
