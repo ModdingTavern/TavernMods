@@ -1,0 +1,21 @@
+{
+  "manifest_version": 2,
+  "id": "Foxydemon88.Foxys-Flatscreen",
+  "name": "Flatscreen Mod",
+  "version": "2.0.0",
+  "description": "A flatscreen VR emulator mod for TavernLib.",
+  "changelog": "- better menu\r\n- changeable keybinds\r\n- saved settings, fov, and sensitivity\r\n- ctrl hand movement that follows your screen less gross\r\n- freeze hands while selected or moving\r\n- radial options tab thing for camera, social tablet, and armor view (and the camera doesnt lag you when opening it)\r\n- when menu is open your screen doesnt move. still f7 to open and close the menu.",
+  "parity_required": false,
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows"
+      ],
+      "download_url": "https://github.com/Foxydemon88/Foxys-Flatscreen/releases/download/v2.0.0/FlatscreenATTMod.Improved.dll",
+      "sha256": "8c48b3929dcaa013bc67a7d594639bd2f96499233fea8ae2bb5910d703f424db",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}
