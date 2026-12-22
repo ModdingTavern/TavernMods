@@ -448,6 +448,25 @@
         ]
       }
     },
+    "Foxydemon88.ColorBlindnessFiltersMod": {
+      "1": {
+        "name": "ColorBlindnessFiltersMod",
+        "author": "Foxydemon88",
+        "description": "A mod for A Township Tale using TavernLib.",
+        "parity_required": false,
+        "targets": [
+          "client_windows"
+        ],
+        "scenes": [
+          "normal",
+          "tutorial"
+        ],
+        "changelog": "This needs the TabletUI mod!! https://github.com/SmoothieBrain/TabletUILib\n(added here because this site doesnt have tabletui yet)\n\nAdds colorblind filter options to A Township Tale on PC VR.\n\n- 8 filter types with adjustable strength from 0–300%.\n- Eye icon on the radial menu with controls.\n- Saving so you dont need to redo it every time.\nRequires: TabletUILib (PC).\n\nAgain, if some of these are wrong, or dont work correctly, then let me know!",
+        "versions": [
+          "1.0.0"
+        ]
+      }
+    },
     "Foxydemon88.Foxys-Flatscreen": {
       "2": {
         "name": "Flatscreen Mod",
