@@ -2,9 +2,9 @@
   "manifest_version": 2,
   "id": "TheRavenSeb.hydrateordiedrate",
   "name": "Hydrate or Dierate",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Adds thirst: a thirst bar that empties over time, and a slow loss of health when it runs out. Other mods can set how much their liquids quench it.",
-  "changelog": "- added ability to set and modify  the thirst stat\r\n-add thirst water command to set how much water gives( can be negative)\r\n-bars now appear on both hands (no icon due to issues with rendering)",
+  "changelog": "- Added thirst reload command that rereads the config for drain and water amount \r\n- Added config reloading every 10 seconds\r\n- Fixed issue where users without the mod was given the thirst stat",
   "parity_required": false,
   "dependencies": {},
   "artifacts": [
@@ -12,7 +12,7 @@
       "targets": [
         "client_android"
       ],
-      "download_url": "https://github.com/TheRavenSeb/hydrateordiedrate/releases/download/1.1.0/HydrateOrDiedrate_QUEST.dll",
+      "download_url": "https://github.com/TheRavenSeb/hydrateordiedrate/releases/download/1.1.1/HydrateOrDiedrate_QUEST.dll",
       "sha256": "e399989ce09562cd30d50f56da566dd9a6aa30083a925459c45ffb9a910bff3d",
       "package": "dll",
       "library_dependencies": []
@@ -22,8 +22,8 @@
         "client_windows",
         "server"
       ],
-      "download_url": "https://github.com/TheRavenSeb/hydrateordiedrate/releases/download/1.1.0/Hydrateordierate.dll",
-      "sha256": "b372d25857f4a66576a73e83802afe60fedab1af7d27b0699a3da1e97b802d20",
+      "download_url": "https://github.com/TheRavenSeb/hydrateordiedrate/releases/download/1.1.1/Hydrateordierate.dll",
+      "sha256": "0e413e459640b6e86f4d57ab93c15811546672afcbf211003b66512e1bfda345",
       "package": "dll",
       "library_dependencies": []
     }

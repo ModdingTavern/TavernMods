@@ -567,10 +567,11 @@
           "client_windows",
           "server"
         ],
-        "changelog": "- added ability to set and modify  the thirst stat\r\n-add thirst water command to set how much water gives( can be negative)\r\n-bars now appear on both hands (no icon due to issues with rendering)",
+        "changelog": "- Added thirst reload command that rereads the config for drain and water amount \r\n- Added config reloading every 10 seconds\r\n- Fixed issue where users without the mod was given the thirst stat",
         "versions": [
           "1.0.3",
-          "1.1.0"
+          "1.1.0",
+          "1.1.1"
         ]
       }
     },
