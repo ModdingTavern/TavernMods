@@ -575,6 +575,21 @@
         ]
       }
     },
+    "calebv2.ATT-Unity-Start-Guide": {
+      "0": {
+        "name": "SyncLib",
+        "author": "calebv2",
+        "description": "SyncLib is a library mod for A Township Tale that enables custom items to be easily implemented",
+        "parity_required": false,
+        "targets": [
+          "client_windows",
+          "server"
+        ],
+        "versions": [
+          "0.1.0"
+        ]
+      }
+    },
     "calebv2.Portal-Gun": {
       "0": {
         "name": "Portal Gun & Portal Doorways",
