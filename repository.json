@@ -597,6 +597,7 @@
         "description": "Server-synchronized rain and snow for A Township Tale",
         "parity_required": false,
         "targets": [
+          "client_android",
           "client_windows",
           "server"
         ],
@@ -604,9 +605,11 @@
           "normal",
           "quest"
         ],
+        "changelog": "One Windows download, `TownRain.dll`, works in both the PCVR client and dedicated server Mods folders. TownRain detects the role at startup. The server schedules shared rain and snow, and each client renders the current storm.\n\nTo upgrade, replace `TownRainTest.dll` on the client and `TownRainServer.dll` on the server with `TownRain.dll`. Restart each game or server process to load the update.\n\nServer owners can use `townweather status`, `townweather start rain 10`, `townweather start snow 30`, and `townweather clear`. The standalone Quest preview uses the same weather protocol.",
         "versions": [
           "1.5.3",
-          "1.6.0"
+          "1.6.0",
+          "1.9.1"
         ]
       }
     }
