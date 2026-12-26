@@ -1,0 +1,25 @@
+{
+  "manifest_version": 2,
+  "id": "EpicSn1pez02.TheLuckySpriggull",
+  "name": "TheLuckySpriggull",
+  "version": "2.3.2",
+  "description": "A coin slot machine for A Township Tale (MelonLoader), built from the game's own models. By Epic.",
+  "changelog": "## The Lucky Spriggull v2.3.2\n\n**Server fix.** Replace `TheLuckySpriggull.dll` in the server's `Mods` and restart. Players on v2.3.x keep working, but installing v2.3.2 everywhere keeps versions matched.\n\n### Fixed\n- **SERVER NEEDS UPDATE with stack-limit mods.** Mods that cap dock stacks (such as AllPouchGatherer, which limits non-bank docks to 1,000) refused the machine's paytable as \"Full\", so players never received it. The machine's own hidden docks and its Winnings now use the game's normal capacity, so the paytable and big wins over 1,000 coins work. Coin In still follows the server's cap. The server logs one line when this happens.\n- **False \"second copy\" warning.** At startup, unrelated mods with \"Spriggull\" in their name (such as SpriggullVariants) were reported as an old copy of this mod. They aren't anymore.\n\nTested on a server running AllPouchGatherer v0.9.2: a new machine received its paytable, 1,000-coin bets spun, and a 3,000-coin win showed in an empty Winnings.",
+  "parity_required": true,
+  "scenes": [
+    "normal",
+    "quest"
+  ],
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows"
+      ],
+      "download_url": "https://github.com/EpicSn1pez02/TheLuckySpriggull/releases/download/v2.3.2/TheLuckySpriggull.dll",
+      "sha256": "2c91f505f8348603bbfc7689b6998846c5d4962b99006e20f5ab6e361b194c08",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}
