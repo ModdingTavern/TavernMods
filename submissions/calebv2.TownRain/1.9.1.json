@@ -1,0 +1,35 @@
+{
+  "manifest_version": 2,
+  "id": "calebv2.TownRain",
+  "name": "Town Rain",
+  "version": "1.9.1",
+  "description": "Server-synchronized rain and snow for A Township Tale",
+  "changelog": "One Windows download, `TownRain.dll`, works in both the PCVR client and dedicated server Mods folders. TownRain detects the role at startup. The server schedules shared rain and snow, and each client renders the current storm.\n\nTo upgrade, replace `TownRainTest.dll` on the client and `TownRainServer.dll` on the server with `TownRain.dll`. Restart each game or server process to load the update.\n\nServer owners can use `townweather status`, `townweather start rain 10`, `townweather start snow 30`, and `townweather clear`. The standalone Quest preview uses the same weather protocol.",
+  "parity_required": false,
+  "scenes": [
+    "normal",
+    "quest"
+  ],
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows",
+        "server"
+      ],
+      "download_url": "https://github.com/calebv2/TownRain/releases/download/v1.9.1-preview.1/TownRain.dll",
+      "sha256": "41d9b8423d793d27e9fd5e509091d8111075e3129b3aac569299af828d1c7386",
+      "package": "dll",
+      "library_dependencies": []
+    },
+    {
+      "targets": [
+        "client_android"
+      ],
+      "download_url": "https://github.com/calebv2/TownRain/releases/download/v1.9.1-preview.1/TownRain.Quest.dll",
+      "sha256": "656cd0c013dc539aedf69a90db1df7621f50abbfc1f7e9ce10119a73b482985c",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}
