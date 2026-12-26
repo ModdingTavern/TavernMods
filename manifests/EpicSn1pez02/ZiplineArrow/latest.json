@@ -1,0 +1,21 @@
+{
+  "manifest_version": 2,
+  "id": "EpicSn1pez02.ZiplineArrow",
+  "name": "ZiplineArrow",
+  "version": "1.5.4",
+  "description": "a rope arrow that strings a zipline you ride with your bow or climb",
+  "changelog": "Fixed: a player climbing the rope when the line came down kept floating in the air, and drifted the way they'd been moving. They now let go and fall.\n\nPut `ZiplineArrow.dll` in the `Mods` folder of the server and every player's game. SyncLib is needed for the workbench recipe. See the README for how to use it.",
+  "parity_required": true,
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows"
+      ],
+      "download_url": "https://github.com/EpicSn1pez02/ZiplineArrow/releases/download/v1.5.4/ZiplineArrow.dll",
+      "sha256": "a759b0d345684591b39f8b0fb551a66700f7e0e5ba62ece6bfecc8229f92c7e6",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}

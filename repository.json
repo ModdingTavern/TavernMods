@@ -448,6 +448,21 @@
         ]
       }
     },
+    "EpicSn1pez02.ZiplineArrow": {
+      "1": {
+        "name": "ZiplineArrow",
+        "author": "EpicSn1pez02",
+        "description": "a rope arrow that strings a zipline you ride with your bow or climb",
+        "parity_required": true,
+        "targets": [
+          "client_windows"
+        ],
+        "changelog": "Fixed: a player climbing the rope when the line came down kept floating in the air, and drifted the way they'd been moving. They now let go and fall.\n\nPut `ZiplineArrow.dll` in the `Mods` folder of the server and every player's game. SyncLib is needed for the workbench recipe. See the README for how to use it.",
+        "versions": [
+          "1.5.4"
+        ]
+      }
+    },
     "Foxydemon88.ColorBlindnessFiltersMod": {
       "1": {
         "name": "ColorBlindnessFiltersMod",
