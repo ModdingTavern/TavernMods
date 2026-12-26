@@ -6,5 +6,9 @@
   "ChatonIsHere.Mjolnir": {
     "by": "ChatonIsHere.Runeforged",
     "note": "Renamed: Mjolnir grew into Runeforged, with Mjolnir as one of its legendaries. Bindings don't carry over."
+  },
+  "MrDuckTheFifth.SyncLib": {
+    "by": "calebv2.ATT-Unity-Start-Guide",
+    "note": "Moved to new creator"
   }
 }
