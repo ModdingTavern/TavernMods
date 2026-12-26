@@ -511,21 +511,6 @@
         ]
       }
     },
-    "MrDuckTheFifth.SyncLib": {
-      "1": {
-        "name": "SyncLib",
-        "author": "MrDuckTheFifth",
-        "description": "SyncLib is a library mod for A Township Tale that enables custom items to be easily implemented by other modders. As well as other generic use cases to make networking more easier.",
-        "parity_required": true,
-        "targets": [
-          "client_windows",
-          "server"
-        ],
-        "versions": [
-          "1.0.4"
-        ]
-      }
-    },
     "Nyx12012.CookingLib": {
       "0": {
         "name": "CookingLib",
@@ -630,6 +615,10 @@
     "ChatonIsHere.Mjolnir": {
       "by": "ChatonIsHere.Runeforged",
       "note": "Renamed: Mjolnir grew into Runeforged, with Mjolnir as one of its legendaries. Bindings don't carry over."
+    },
+    "MrDuckTheFifth.SyncLib": {
+      "by": "calebv2.ATT-Unity-Start-Guide",
+      "note": "Moved to new creator"
     },
     "Nyx12012.TavernEssentials": {
       "by": "ModdingTavern.TavernEssentials",
