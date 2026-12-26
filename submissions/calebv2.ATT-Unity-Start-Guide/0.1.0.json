@@ -1,0 +1,21 @@
+{
+  "manifest_version": 2,
+  "id": "calebv2.ATT-Unity-Start-Guide",
+  "name": "SyncLib",
+  "version": "0.1.0",
+  "description": "SyncLib is a library mod for A Township Tale that enables custom items to be easily implemented",
+  "parity_required": false,
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows",
+        "server"
+      ],
+      "download_url": "https://github.com/calebv2/ATT-Unity-Start-Guide/releases/download/v0.1.0/SyncLib.dll",
+      "sha256": "1eed266adb2146c568439e335c39d997957a300e427f2138667c14048a969a75",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}
