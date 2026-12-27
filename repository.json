@@ -368,6 +368,22 @@
         ]
       }
     },
+    "Cheeto35.Cheetos-Farming": {
+      "1": {
+        "name": "Cheetos-Farming",
+        "author": "Cheeto35",
+        "description": "A farming and cooking mod for A Township Tale: tools, plots, seeds, new crops, a watering can and a kitchen in town.",
+        "parity_required": true,
+        "targets": [
+          "client_windows",
+          "server"
+        ],
+        "changelog": "- Works with [Town Fishing](https://github.com/calebv2/TownFishing), Vman's fishing mod. Its fish slices make a sandwich and a pie for\n  each of its five fish. A fish dish gives the whole cooked fish's own effects, made stronger: 1.25 times in a\n  sandwich and 1.5 times in a pie, for both strength and length. Town Fishing isn't needed: without it there are no\n  fish slices to make them from.\n- A server's own `kitchen.txt` that has no fish dishes gets the built-in ones added.\n- The kitchen's slots also take items another mod adds after this one loads (Town Fishing's fish slices arrive\n  that way).",
+        "versions": [
+          "1.2.0"
+        ]
+      }
+    },
     "Cheeto35.CheetosOreSpawnFix": {
       "1": {
         "name": "CheetosOreSpawnFix",
