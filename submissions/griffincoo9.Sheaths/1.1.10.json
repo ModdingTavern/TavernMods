@@ -1,0 +1,35 @@
+{
+  "manifest_version": 2,
+  "id": "griffincoo9.Sheaths",
+  "name": "Sheaths",
+  "version": "1.1.10",
+  "description": "sheaths for att",
+  "changelog": "The long sword's sheath now helps you, and sheaths have weight. On PC and Quest.\n\n- Long sword: while you hold its sheath in your hand, the tip only has to come near the opening, and the last part is pulled in for you. The other sheaths still only help in a slot.\n- Weight: sheaths trail your hand a little. Longer ones feel heavier, a sword inside makes them heavier, and a second hand makes them lighter.\n\nPC and server: put Sheaths.dll in the Mods folder.\nQuest: put Sheaths.dll in\n/sdcard/Android/data/com.Alta.ATownshipTale/files/MelonLoader/com.Alta.ATownshipTale/Mods/\n\nThe server needs the PC version, or there will be no sheaths. Everybody who joins needs the mod too.",
+  "parity_required": false,
+  "scenes": [
+    "normal",
+    "quest"
+  ],
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows",
+        "server"
+      ],
+      "download_url": "https://github.com/griffincoo9/Sheaths/releases/download/1.1.10/Sheaths.dll",
+      "sha256": "97f16b4abd07d5124a28f1f67f16c7cf799f3f596d148a223fb9868e65767833",
+      "package": "dll",
+      "library_dependencies": []
+    },
+    {
+      "targets": [
+        "client_android"
+      ],
+      "download_url": "https://github.com/griffincoo9/Sheaths/releases/download/1.1.10/Sheaths.quest.dll",
+      "sha256": "642d3c1a94ff8c485265f3a1f9da1c4cbb9f82e0ae7a97397220c38b7d417cd2",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}
