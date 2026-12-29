@@ -662,6 +662,27 @@
           "1.9.1"
         ]
       }
+    },
+    "griffincoo9.Sheaths": {
+      "1": {
+        "name": "Sheaths",
+        "author": "griffincoo9",
+        "description": "sheaths for att",
+        "parity_required": false,
+        "targets": [
+          "client_android",
+          "client_windows",
+          "server"
+        ],
+        "scenes": [
+          "normal",
+          "quest"
+        ],
+        "changelog": "The long sword's sheath now helps you, and sheaths have weight. On PC and Quest.\n\n- Long sword: while you hold its sheath in your hand, the tip only has to come near the opening, and the last part is pulled in for you. The other sheaths still only help in a slot.\n- Weight: sheaths trail your hand a little. Longer ones feel heavier, a sword inside makes them heavier, and a second hand makes them lighter.\n\nPC and server: put Sheaths.dll in the Mods folder.\nQuest: put Sheaths.dll in\n/sdcard/Android/data/com.Alta.ATownshipTale/files/MelonLoader/com.Alta.ATownshipTale/Mods/\n\nThe server needs the PC version, or there will be no sheaths. Everybody who joins needs the mod too.",
+        "versions": [
+          "1.1.10"
+        ]
+      }
     }
   },
   "replaced": {
