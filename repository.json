@@ -610,6 +610,27 @@
         ]
       }
     },
+    "Treble66.ATT-Tales-Untold": {
+      "1": {
+        "name": "ATT-Tales-Untold",
+        "author": "Treble66",
+        "description": "add tons of new mechanics and enemies/bosses",
+        "parity_required": true,
+        "targets": [
+          "client_android",
+          "client_windows",
+          "server"
+        ],
+        "scenes": [
+          "normal",
+          "quest"
+        ],
+        "changelog": "1.0 first release over 50 new enemies and bosses aswell as new mechanics like enchanting and gliders",
+        "versions": [
+          "1.0.0"
+        ]
+      }
+    },
     "calebv2.ATT-Unity-Start-Guide": {
       "0": {
         "name": "SyncLib",
