@@ -615,8 +615,9 @@
         "name": "ATT-Tales-Untold",
         "author": "Treble66",
         "description": "add tons of new mechanics and enemies/bosses",
-        "parity_required": true,
+        "parity_required": false,
         "targets": [
+          "client_android",
           "client_windows",
           "server"
         ],
@@ -624,10 +625,10 @@
           "normal",
           "quest"
         ],
-        "changelog": "fixed a compatabillit issue",
         "versions": [
           "1.0.0",
-          "1.0.1"
+          "1.0.1",
+          "1.0.2"
         ]
       }
     },
