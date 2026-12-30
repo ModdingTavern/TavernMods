@@ -617,7 +617,6 @@
         "description": "add tons of new mechanics and enemies/bosses",
         "parity_required": true,
         "targets": [
-          "client_android",
           "client_windows",
           "server"
         ],
@@ -625,9 +624,10 @@
           "normal",
           "quest"
         ],
-        "changelog": "1.0 first release over 50 new enemies and bosses aswell as new mechanics like enchanting and gliders",
+        "changelog": "fixed a compatabillit issue",
         "versions": [
-          "1.0.0"
+          "1.0.0",
+          "1.0.1"
         ]
       }
     },
