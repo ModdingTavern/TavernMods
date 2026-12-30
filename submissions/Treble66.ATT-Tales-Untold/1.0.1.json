@@ -1,0 +1,26 @@
+{
+  "manifest_version": 2,
+  "id": "Treble66.ATT-Tales-Untold",
+  "name": "ATT-Tales-Untold",
+  "version": "1.0.1",
+  "description": "add tons of new mechanics and enemies/bosses",
+  "changelog": "fixed a compatabillit issue",
+  "parity_required": true,
+  "scenes": [
+    "normal",
+    "quest"
+  ],
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows",
+        "server"
+      ],
+      "download_url": "https://github.com/Treble66/ATT-Tales-Untold/releases/download/1.0.1/TalesUntold.dll",
+      "sha256": "a9309a186981cb54c722914150f3c7b769f9908d3f4be44c74a1a36bcaee6841",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}
