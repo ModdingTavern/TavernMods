@@ -1,0 +1,22 @@
+{
+  "manifest_version": 2,
+  "id": "Nyx12012.FixtureLib",
+  "name": "FixtureLib",
+  "version": "1.0.2",
+  "description": "Lets mods and server owners place objects that spawn once in every world.",
+  "changelog": "- The same file as 1.0.1, now also listed for PC players, because mods such as Ambrosia need it there to start. It does nothing on a player's PC.",
+  "parity_required": false,
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows",
+        "server"
+      ],
+      "download_url": "https://github.com/Nyx12012/FixtureLib/releases/download/v1.0.1/FixtureLib.dll",
+      "sha256": "0287231b951551667ef5a4cb4486299faf587423327cbbef97e8eae8dad7a1d9",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}
