@@ -1,0 +1,21 @@
+{
+  "manifest_version": 2,
+  "id": "TopMod1.Beta-ATT-Custom-Mod-Server",
+  "name": "Prefab Builder System",
+  "version": "2.4.0",
+  "description": "a Command system to build premade prefabs buildings",
+  "changelog": "Adds server commands to paste and delete structures in A Township Tale.",
+  "parity_required": false,
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "server"
+      ],
+      "download_url": "https://github.com/TopMod1/Beta-ATT-Custom-Mod-Server/releases/download/v2.4.0/ATTCustomBuildings.Server.v2.4.dll",
+      "sha256": "158d79fa83cbe2f966025e184ba6204d98eb81f074604019c909fa2b84b927f8",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}

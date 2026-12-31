@@ -1,0 +1,21 @@
+{
+  "manifest_version": 2,
+  "id": "EpicSn1pez02.WheelOfHebios",
+  "name": "WheelOfHebios",
+  "version": "0.1.11",
+  "description": "A betting wheel for up to four stations at once in A Township Tale",
+  "changelog": "## Wheel of Hebios v0.1.11\n\nThe first release: a betting wheel for up to four stations at once.\n\n- **Bet on red, black or green.** Slide coins into the slots, or touch a coin pouch to one. Red and black pay 2x, green pays 24x.\n- **One spin for everybody.** The first coin starts a 20-second countdown on the wheel's golden face, with a tick for each of the last five seconds.\n- **Winnings come out of the Hebios's mouth** on the front of your stand. Only the closest player can take them.\n- **The server decides everything:** bets, results and payouts. Wins are saved with the wheel, so a restart doesn't lose them.\n- **Its own ledger** for server owners, with totals by color, player and wheel.\n- **Version check:** if a game is too old for its server, the stands say UPDATE YOUR MOD.\n- **Settings** for payouts, countdown length and the most coins per bet.\n\n### Install\nPut `WheelOfHebios.dll` in the `Mods` folder of the server **and** every player's game, then restart. Everyone needs the same version. An admin spawns the wheel with `spawn <player> 21253`.",
+  "parity_required": true,
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows"
+      ],
+      "download_url": "https://github.com/EpicSn1pez02/WheelOfHebios/releases/download/v0.1.11/WheelOfHebios.dll",
+      "sha256": "7861e3158aa60ab29860d0f95406791dbd41ada7a95f7963c9053dd754201a2d",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}

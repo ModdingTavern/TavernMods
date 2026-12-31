@@ -483,6 +483,21 @@
         ]
       }
     },
+    "EpicSn1pez02.WheelOfHebios": {
+      "0": {
+        "name": "WheelOfHebios",
+        "author": "EpicSn1pez02",
+        "description": "A betting wheel for up to four stations at once in A Township Tale",
+        "parity_required": true,
+        "targets": [
+          "client_windows"
+        ],
+        "changelog": "## Wheel of Hebios v0.1.11\n\nThe first release: a betting wheel for up to four stations at once.\n\n- **Bet on red, black or green.** Slide coins into the slots, or touch a coin pouch to one. Red and black pay 2x, green pays 24x.\n- **One spin for everybody.** The first coin starts a 20-second countdown on the wheel's golden face, with a tick for each of the last five seconds.\n- **Winnings come out of the Hebios's mouth** on the front of your stand. Only the closest player can take them.\n- **The server decides everything:** bets, results and payouts. Wins are saved with the wheel, so a restart doesn't lose them.\n- **Its own ledger** for server owners, with totals by color, player and wheel.\n- **Version check:** if a game is too old for its server, the stands say UPDATE YOUR MOD.\n- **Settings** for payouts, countdown length and the most coins per bet.\n\n### Install\nPut `WheelOfHebios.dll` in the `Mods` folder of the server **and** every player's game, then restart. Everyone needs the same version. An admin spawns the wheel with `spawn <player> 21253`.",
+        "versions": [
+          "0.1.11"
+        ]
+      }
+    },
     "EpicSn1pez02.ZiplineArrow": {
       "1": {
         "name": "ZiplineArrow",
@@ -644,6 +659,21 @@
         ]
       }
     },
+    "TopMod1.Beta-ATT-Custom-Mod-Server": {
+      "2": {
+        "name": "Prefab Builder System",
+        "author": "TopMod1",
+        "description": "a Command system to build premade prefabs buildings",
+        "parity_required": false,
+        "targets": [
+          "server"
+        ],
+        "changelog": "Adds server commands to paste and delete structures in A Township Tale.",
+        "versions": [
+          "2.4.0"
+        ]
+      }
+    },
     "Treble66.ATT-Tales-Untold": {
       "1": {
         "name": "ATT-Tales-Untold",
@@ -659,10 +689,12 @@
           "normal",
           "quest"
         ],
+        "changelog": "wings fixed\r\nserver crashing fixed (i think)\r\nmap icons fixed",
         "versions": [
           "1.0.0",
           "1.0.1",
-          "1.0.2"
+          "1.0.2",
+          "1.1.0"
         ]
       }
     },
