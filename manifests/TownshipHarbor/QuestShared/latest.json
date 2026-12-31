@@ -1,0 +1,21 @@
+{
+  "manifest_version": 2,
+  "id": "TownshipHarbor.QuestShared",
+  "name": "QuestShared",
+  "version": "1.0.0",
+  "description": "Shared code for caleb's own Quest mods. Adds nothing alone; Town Fishing needs it.",
+  "changelog": "Shared code for caleb's own Quest mods. Adds nothing alone; Town Fishing needs it.\n\nBy caleb.",
+  "parity_required": false,
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_android"
+      ],
+      "download_url": "https://github.com/TownshipHarbor/QuestShared/releases/download/v1.0.0/QuestShared.dll",
+      "sha256": "c12c9ac3217a941b0c4b71ecda4b97ae78c6467409e997c0656e06f2bf620608",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}

@@ -890,6 +890,21 @@
         ]
       }
     },
+    "TownshipHarbor.QuestShared": {
+      "1": {
+        "name": "QuestShared",
+        "author": "TownshipHarbor",
+        "description": "Shared code for caleb's own Quest mods. Adds nothing alone; Town Fishing needs it.",
+        "parity_required": false,
+        "targets": [
+          "client_android"
+        ],
+        "changelog": "Shared code for caleb's own Quest mods. Adds nothing alone; Town Fishing needs it.\n\nBy caleb.",
+        "versions": [
+          "1.0.0"
+        ]
+      }
+    },
     "TownshipHarbor.TavernMagic": {
       "1": {
         "name": "TavernMagic",
