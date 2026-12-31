@@ -1,0 +1,31 @@
+{
+  "manifest_version": 2,
+  "id": "Cheeto35.Satchel",
+  "name": "Satchel",
+  "version": "1.1.0",
+  "description": "A small 2x2 leather bag worn on the hip.",
+  "changelog": "Satchel 1.1.0, now on the Quest too.\n\n- **Fill it on your hip:** let go of an item at your hip and it goes into the Satchel, the same way you fill the normal bag on your back. It stacks with what's already there when it can.\n- **Hangs lower when you carry it:** the bag droops a little more from its handle, so the handle isn't so close to the flap. It sits on your hip the same as before.\n- **Quest version:** `SatchelQuest.dll`, with help from Shadow on the Quest port. PC and Quest players can share bags on the same server.\n\n**Install:** the server and every PC player need `Satchel.dll` in the game's `Mods` folder (MelonLoader v0.7.3, game build `main-1.7.2.1.42203`). Quest players put `SatchelQuest.dll` in `Mods` on the headset (LemonLoader). Your existing Satchels carry over.",
+  "parity_required": true,
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows",
+        "server"
+      ],
+      "download_url": "https://github.com/Cheeto35/Satchel/releases/download/v1.1.0/Satchel.dll",
+      "sha256": "f9f621ab7b26f9a0ba7932762f497d56f8ede2438a6b805ee85895a45474a0dd",
+      "package": "dll",
+      "library_dependencies": []
+    },
+    {
+      "targets": [
+        "client_android"
+      ],
+      "download_url": "https://github.com/Cheeto35/Satchel/releases/download/v1.1.0/SatchelQuest.dll",
+      "sha256": "905e238c8293765c4c367f333cf31dbbdb64a028e6d8fcd7bc0dbcfac8c5df44",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}

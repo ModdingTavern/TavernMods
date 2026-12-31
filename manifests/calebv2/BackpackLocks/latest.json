@@ -1,0 +1,31 @@
+{
+  "manifest_version": 2,
+  "id": "calebv2.BackpackLocks",
+  "name": "Backpack Locks",
+  "version": "1.1.27",
+  "description": "Lock your bag so only you can open or wear it, and summon it back when you drop it.",
+  "changelog": "- Staff can lock and unlock any player's bag (grab the lock, or hold the bag and press L on PC). The bag keeps its owner. Staff could already pick up and wear locked bags.\n- Staff detection also accepts the server console permission, and the server logs each lookup (`BACKPACK_STAFF_LOOKUP`). On servers where the lookup fails, list staff account IDs in `UserData/MelonPreferences.cfg` under `[BackpackLocks] StaffAccountIds`.\n- An unlocked bag worn by another player (on the back, or a satchel on the belt) becomes theirs and locks to them.\n- A locked bag can no longer be put into a Wooden Net. A locked bag already in a net drops out of it.\n\nInstall `BackpackLocks.dll` on the dedicated server and MelonLoader PC clients, then restart the server.\n\nThe Quest build (`BackpackLocks.Quest.dll`) is unchanged from v1.1.26. On LemonLoader Quest clients, rename it to `BackpackLocks.dll` and replace the existing copy in `Mods`. Quest staff can't toggle other players' locks yet.",
+  "parity_required": false,
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows",
+        "server"
+      ],
+      "download_url": "https://github.com/calebv2/BackpackLocks/releases/download/v1.1.27/BackpackLocks.dll",
+      "sha256": "e93ee9436f16e0ba5cad5a4884b89a10a89d3054253521eb01d20a7d6a195d07",
+      "package": "dll",
+      "library_dependencies": []
+    },
+    {
+      "targets": [
+        "client_android"
+      ],
+      "download_url": "https://github.com/calebv2/BackpackLocks/releases/download/v1.1.27/BackpackLocks.Quest.dll",
+      "sha256": "25a8da74fd1c22b391db2c2d733b303aa3d7ebd6a54ca5e266dc4494773377d7",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}

@@ -400,6 +400,23 @@
         ]
       }
     },
+    "Cheeto35.Satchel": {
+      "1": {
+        "name": "Satchel",
+        "author": "Cheeto35",
+        "description": "A small 2x2 leather bag worn on the hip.",
+        "parity_required": true,
+        "targets": [
+          "client_android",
+          "client_windows",
+          "server"
+        ],
+        "changelog": "Satchel 1.1.0, now on the Quest too.\n\n- **Fill it on your hip:** let go of an item at your hip and it goes into the Satchel, the same way you fill the normal bag on your back. It stacks with what's already there when it can.\n- **Hangs lower when you carry it:** the bag droops a little more from its handle, so the handle isn't so close to the flap. It sits on your hip the same as before.\n- **Quest version:** `SatchelQuest.dll`, with help from Shadow on the Quest port. PC and Quest players can share bags on the same server.\n\n**Install:** the server and every PC player need `Satchel.dll` in the game's `Mods` folder (MelonLoader v0.7.3, game build `main-1.7.2.1.42203`). Quest players put `SatchelQuest.dll` in `Mods` on the headset (LemonLoader). Your existing Satchels carry over.",
+        "versions": [
+          "1.1.0"
+        ]
+      }
+    },
     "Circl-NoE.ATTMateriaLib": {
       "1": {
         "name": "MateriaLib",
@@ -710,6 +727,23 @@
         ],
         "versions": [
           "0.1.0"
+        ]
+      }
+    },
+    "calebv2.BackpackLocks": {
+      "1": {
+        "name": "Backpack Locks",
+        "author": "calebv2",
+        "description": "Lock your bag so only you can open or wear it, and summon it back when you drop it.",
+        "parity_required": false,
+        "targets": [
+          "client_android",
+          "client_windows",
+          "server"
+        ],
+        "changelog": "- Staff can lock and unlock any player's bag (grab the lock, or hold the bag and press L on PC). The bag keeps its owner. Staff could already pick up and wear locked bags.\n- Staff detection also accepts the server console permission, and the server logs each lookup (`BACKPACK_STAFF_LOOKUP`). On servers where the lookup fails, list staff account IDs in `UserData/MelonPreferences.cfg` under `[BackpackLocks] StaffAccountIds`.\n- An unlocked bag worn by another player (on the back, or a satchel on the belt) becomes theirs and locks to them.\n- A locked bag can no longer be put into a Wooden Net. A locked bag already in a net drops out of it.\n\nInstall `BackpackLocks.dll` on the dedicated server and MelonLoader PC clients, then restart the server.\n\nThe Quest build (`BackpackLocks.Quest.dll`) is unchanged from v1.1.26. On LemonLoader Quest clients, rename it to `BackpackLocks.dll` and replace the existing copy in `Mods`. Quest staff can't toggle other players' locks yet.",
+        "versions": [
+          "1.1.27"
         ]
       }
     },
