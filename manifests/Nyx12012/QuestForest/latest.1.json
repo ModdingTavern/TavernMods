@@ -1,0 +1,31 @@
+{
+  "manifest_version": 2,
+  "id": "Nyx12012.QuestForest",
+  "name": "QuestForest",
+  "version": "1.1.0",
+  "description": "The PC Forest on A Township Tale's Quest map, for PC and Quest players",
+  "changelog": "QuestForest 1.1.0\n\n- Shorter freeze after you join: the Forest's setup is built while the join screen is up.\n- Smoother walking in the Forest: its pieces load a few at a time instead of in bursts.\n- PC: still scenery and standing trees near you are drawn merged, so busy spots draw far less. Every tree is still a real tree you can chop.\n- Works with 1.0.0. Servers and players on either version can play together, and servers don't need to update.\n\nPC and servers: QuestForest-1.1.0.zip below, put QuestForest.dll in Mods.\nQuest: update QuestForest on the Download mods board.",
+  "parity_required": true,
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows",
+        "server"
+      ],
+      "download_url": "https://github.com/Nyx12012/QuestForest/releases/download/v1.1.0/QuestForest.dll",
+      "sha256": "6e714d552f143067d8d0d884a8654d12a3e22dc9e79330930c264ab13ee84568",
+      "package": "dll",
+      "library_dependencies": []
+    },
+    {
+      "targets": [
+        "client_android"
+      ],
+      "download_url": "https://github.com/Nyx12012/QuestForest/releases/download/v1.1.0/QuestForest.Quest.dll",
+      "sha256": "0036905d1f889e5f97805e12ce340ece7852691d864e324e7031a2adca2ccf54",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}

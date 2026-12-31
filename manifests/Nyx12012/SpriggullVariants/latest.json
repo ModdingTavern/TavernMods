@@ -1,0 +1,31 @@
+{
+  "manifest_version": 2,
+  "id": "Nyx12012.SpriggullVariants",
+  "name": "SpriggullVariants",
+  "version": "0.1.1",
+  "description": "Two colour spriggulls that drop the feathers they wear. Server, PC client and Quest client.",
+  "changelog": "**Changed:** server. `SpriggullVariants.dll` (server and PC client) and `SpriggullVariantsQuest.dll` are rebuilt; nothing changes on the clients.\n\nVariants now hatch in the wild out of the box. `Mode` starts as `live`, so a fresh server shows them as soon as it starts, with no console command.\n\n- Upgrading from 0.1.0: your config already says `Mode = \"count\"`. Set it to `live`, or run `spriggullvariants mode live` once.\n- `spriggullvariants mode count` still keeps natural spawns native and only counts, and `off` does nothing.\n\nInstall `SpriggullVariants.dll` in `Mods` on the server and on every PC client, and `SpriggullVariantsQuest.dll` on every Quest client. A client without it can't see the variant birds.",
+  "parity_required": true,
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows",
+        "server"
+      ],
+      "download_url": "https://github.com/Nyx12012/SpriggullVariants/releases/download/v0.1.1/SpriggullVariants.dll",
+      "sha256": "a96bc552fd7a679a92952a81a25e9e6dcd67d38c343864a485c61cbb8e2982af",
+      "package": "dll",
+      "library_dependencies": []
+    },
+    {
+      "targets": [
+        "client_android"
+      ],
+      "download_url": "https://github.com/Nyx12012/SpriggullVariants/releases/download/v0.1.1/SpriggullVariantsQuest.dll",
+      "sha256": "c2c35c1710e5eae8a56d496652132e1b94bf1f48c4a483738e1aa4ba43d48411",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}
