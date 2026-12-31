@@ -1,0 +1,39 @@
+{
+  "manifest_version": 2,
+  "id": "Nyx12012.att-admin-bot",
+  "name": "att-admin-bot",
+  "version": "2.12.0",
+  "description": "Self-hosted Discord admin bot for A Township Tale servers on TavernLib",
+  "changelog": "Server file 1.12.0, PC client 1.14.0.\n\n- **Whitelist:** `/whitelist` lets only listed players join.\n- **Plots:** the server keeps intruders out and puts back anything they take. Admins pick what plot owners may change.\n- **Web panel:** see and edit inventories, with automatic backups. It listens on the bot's own PC only, unless you change that.\n- **Scheduled restarts and crash watch.**\n- **Tablet:** a new menu that stays in front of you, and a Kits and buffs page.\n- **Selling:** sell everything you carry in one go.\n\nRestart the server after updating. Full list: https://github.com/Nyx12012/ATT-Admin-Bot/releases/tag/v2.12.0",
+  "parity_required": true,
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows"
+      ],
+      "download_url": "https://github.com/Nyx12012/att-admin-bot/releases/download/v2.12.0/BotCore.Client.dll",
+      "sha256": "2d726f5d654c81a086065725647a9616293f2af244d4dfa69c2f5af3fee63f01",
+      "package": "dll",
+      "library_dependencies": []
+    },
+    {
+      "targets": [
+        "client_android"
+      ],
+      "download_url": "https://github.com/Nyx12012/att-admin-bot/releases/download/v2.12.0/BotCore.Client.Quest.dll",
+      "sha256": "8d06f0ff541edccf03987009cbebd63e67c412050685cf9dfef613c216ce45d7",
+      "package": "dll",
+      "library_dependencies": []
+    },
+    {
+      "targets": [
+        "server"
+      ],
+      "download_url": "https://github.com/Nyx12012/att-admin-bot/releases/download/v2.12.0/BotCore.Server.dll",
+      "sha256": "2a9760fab42790e7e3b369e4456dc291d3b1e1a33cb094e1058c83bbab88e922",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}
