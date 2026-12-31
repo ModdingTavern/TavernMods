@@ -205,9 +205,10 @@
           "client_windows",
           "server"
         ],
-        "changelog": "- Literally no changes, just had to rebuild for CustomRecipesAPI v11",
+        "changelog": "- The same file as 7.0.0, now listed as needing CustomRecipesAPI 14.0.0 or later, so it installs alongside mods that need that version.",
         "versions": [
-          "7.0.0"
+          "7.0.0",
+          "7.0.1"
         ]
       }
     },

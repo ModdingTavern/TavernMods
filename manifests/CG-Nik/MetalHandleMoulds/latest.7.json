@@ -2,13 +2,12 @@
   "manifest_version": 2,
   "id": "CG-Nik.MetalHandleMoulds",
   "name": "MetalHandleMoulds",
-  "version": "7.0.0",
-  "author": "CG-Nik",
+  "version": "7.0.1",
   "description": "Adds moulds for the seven metal handles, found as loot or made as temporary moulds at the Standard Mould Press.",
-  "changelog": "- Literally no changes, just had to rebuild for CustomRecipesAPI v11",
+  "changelog": "- The same file as 7.0.0, now listed as needing CustomRecipesAPI 14.0.0 or later, so it installs alongside mods that need that version.",
   "parity_required": true,
   "dependencies": {
-    "CG-Nik.CustomRecipesAPI": "11.0.0"
+    "CG-Nik.CustomRecipesAPI": "14.0.0"
   },
   "artifacts": [
     {
