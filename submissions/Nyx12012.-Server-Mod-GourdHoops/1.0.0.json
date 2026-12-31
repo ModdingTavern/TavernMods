@@ -1,0 +1,31 @@
+{
+  "manifest_version": 2,
+  "id": "Nyx12012.-Server-Mod-GourdHoops",
+  "name": "Gourd Hoops",
+  "version": "1.0.0",
+  "description": "Hang gourd canteens on the potion hoops on your bag in A Township Tale",
+  "changelog": "Hang gourd canteens on your bag's potion hoops. Put GourdHoops.dll in the server's Mods folder and in each player's Mods folder. Settings are in the README.",
+  "parity_required": true,
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows",
+        "server"
+      ],
+      "download_url": "https://github.com/Nyx12012/-Server-Mod-GourdHoops/releases/download/v1.0.0/GourdHoops.dll",
+      "sha256": "a728f795491c3cfc7d0f6cc890150924807e25fd41e29e49d02d41177479d50b",
+      "package": "dll",
+      "library_dependencies": []
+    },
+    {
+      "targets": [
+        "client_android"
+      ],
+      "download_url": "https://github.com/Nyx12012/-Server-Mod-GourdHoops/releases/download/v1.0.0/GourdHoopsQuest.dll",
+      "sha256": "526b9b9fa019d9142f0db0857583933346b217437bef474cc912c5c3f662eb5c",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}
