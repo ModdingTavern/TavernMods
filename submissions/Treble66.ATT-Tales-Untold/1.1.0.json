@@ -1,0 +1,27 @@
+{
+  "manifest_version": 2,
+  "id": "Treble66.ATT-Tales-Untold",
+  "name": "ATT-Tales-Untold",
+  "version": "1.1.0",
+  "description": "add tons of new mechanics and enemies/bosses",
+  "changelog": "wings fixed\r\nserver crashing fixed (i think)\r\nmap icons fixed",
+  "parity_required": false,
+  "scenes": [
+    "normal",
+    "quest"
+  ],
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows",
+        "server",
+        "client_android"
+      ],
+      "download_url": "https://github.com/Treble66/ATT-Tales-Untold/releases/download/1.1.0/TalesUntold.dll",
+      "sha256": "337169e67c437d3d41e1e2b25cf6639315407b95303348f66b77abec3023a95a",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}
