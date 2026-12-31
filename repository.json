@@ -1,6 +1,23 @@
 {
   "index_version": 2,
   "mods": {
+    "Bluesugar3.BluesArcheryOverhaul": {
+      "0": {
+        "name": "Blue's Archery Overhaul",
+        "author": "Bluesugar3",
+        "description": "Rebuilds the Ranged skill tree into three paths: Quick, Charge and Multi.",
+        "parity_required": true,
+        "targets": [
+          "client_android",
+          "client_windows",
+          "server"
+        ],
+        "changelog": "Balance update. Every player needs this version: PC and Quest copies on 0.19.17 or older are turned away at join and told to update.\n\n```diff\n- Seeking Volley: its homing ghosts ricochet, jumping from every creature they chain through\n+ Seeking Volley: homing shots never ricochet (no ground skip, no jump)\n- Ricochet: one jump per landed arrow (Bounces 1)\n+ Ricochet: a jump bounces on once more (Bounces 2, as in 0.19.16)\n```\n\nWhy: on Dec 5–6, 36% of Seeking Volley's damage came from Ricochet jumps; it did 156 damage a minute, 3.85× the median skill. Burst lost the most from 0.19.17's single bounce (31 → 23 a minute).\n\nPC: put `BluesArcheryOverhaul.dll` in the `Mods` folder of the server and the game (MelonLoader 0.7.3). Quest: copy `BluesArcheryOverhaul.Quest.dll` into the headset's `Android/data/com.Alta.ATownshipTale/files/MelonLoader/com.Alta.ATownshipTale/Mods/`.\n\nA server whose settings file has `[Ricochet] Bounces = 1` set by hand keeps 1.",
+        "versions": [
+          "0.19.18"
+        ]
+      }
+    },
     "CG-Nik.CGNiksCustomMaterialVariants": {
       "7": {
         "name": "CGNiksCustomMaterialVariants",
@@ -588,6 +605,23 @@
         "targets": [
           "client_windows"
         ],
+        "versions": [
+          "1.0.0"
+        ]
+      }
+    },
+    "Nyx12012.-Server-Mod-GourdHoops": {
+      "1": {
+        "name": "Gourd Hoops",
+        "author": "Nyx12012",
+        "description": "Hang gourd canteens on the potion hoops on your bag in A Township Tale",
+        "parity_required": true,
+        "targets": [
+          "client_android",
+          "client_windows",
+          "server"
+        ],
+        "changelog": "Hang gourd canteens on your bag's potion hoops. Put GourdHoops.dll in the server's Mods folder and in each player's Mods folder. Settings are in the README.",
         "versions": [
           "1.0.0"
         ]
