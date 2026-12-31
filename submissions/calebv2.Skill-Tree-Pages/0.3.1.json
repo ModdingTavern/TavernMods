@@ -1,0 +1,22 @@
+{
+  "manifest_version": 2,
+  "id": "calebv2.Skill-Tree-Pages",
+  "name": "Skill Tree Pages",
+  "version": "0.3.1",
+  "description": "Raises the limit on learned skills, with pages on the shrines to fit them all.",
+  "changelog": "Configurable skill limits, shrine paging, navigation panels, and controller feedback. Install RevampedSkills.dll on the server and every client, replacing the previous DLL, then restart. PC test build.",
+  "parity_required": true,
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows",
+        "server"
+      ],
+      "download_url": "https://github.com/calebv2/Skill-Tree-Pages/releases/download/v0.3.1/RevampedSkills.dll",
+      "sha256": "8f95974ffffe58dfb52eda132e3811405a90ef8b255a73c10ae465ce03a692e7",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}
