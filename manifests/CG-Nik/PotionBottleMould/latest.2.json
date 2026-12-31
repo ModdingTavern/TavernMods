@@ -1,0 +1,25 @@
+{
+  "manifest_version": 2,
+  "id": "CG-Nik.PotionBottleMould",
+  "name": "Potion Bottle Mould",
+  "version": "2.0.0",
+  "description": "A mould for casting your own potion bottles, in more than one material.",
+  "changelog": "- Increased the cost of the Mould from 2 Annealed Glass to 5 Annealed Glass",
+  "parity_required": true,
+  "dependencies": {
+    "CG-Nik.CustomRecipesAPI": "14.0.0",
+    "CG-Nik.CGNiksCustomResources": "2.0.0"
+  },
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows",
+        "server"
+      ],
+      "download_url": "https://github.com/CG-Nik/PotionBottleMould/releases/download/v2/PotionBottleMould.dll",
+      "sha256": "d2c521d77c2b3212729703a3f771cd99e0712fec366a73bc36ef0531eccbcabf",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}

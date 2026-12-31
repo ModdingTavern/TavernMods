@@ -212,6 +212,22 @@
         ]
       }
     },
+    "CG-Nik.PotionBottleMould": {
+      "2": {
+        "name": "Potion Bottle Mould",
+        "author": "CG-Nik",
+        "description": "A mould for casting your own potion bottles, in more than one material.",
+        "parity_required": true,
+        "targets": [
+          "client_windows",
+          "server"
+        ],
+        "changelog": "- Increased the cost of the Mould from 2 Annealed Glass to 5 Annealed Glass",
+        "versions": [
+          "2.0.0"
+        ]
+      }
+    },
     "CG-Nik.StingerReadded": {
       "10": {
         "name": "StingerReadded",
