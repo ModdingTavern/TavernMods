@@ -18,6 +18,22 @@
         ]
       }
     },
+    "CG-Nik.Ambrosia": {
+      "7": {
+        "name": "Ambrosia",
+        "author": "CG-Nik",
+        "description": "A new liquid that heals you, and turns some items into others.",
+        "parity_required": true,
+        "targets": [
+          "client_windows",
+          "server"
+        ],
+        "changelog": "- Added a recipe that turns Turabada Arms into Stone and random Ores",
+        "versions": [
+          "7.0.0"
+        ]
+      }
+    },
     "CG-Nik.CGNiksCustomMaterialVariants": {
       "7": {
         "name": "CGNiksCustomMaterialVariants",

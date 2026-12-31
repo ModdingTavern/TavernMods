@@ -1,0 +1,25 @@
+{
+  "manifest_version": 2,
+  "id": "CG-Nik.Ambrosia",
+  "name": "Ambrosia",
+  "version": "7.0.0",
+  "description": "A new liquid that heals you, and turns some items into others.",
+  "changelog": "- Added a recipe that turns Turabada Arms into Stone and random Ores",
+  "parity_required": true,
+  "dependencies": {
+    "Nyx12012.CookingLib": "0.3.0",
+    "Nyx12012.FixtureLib": "1.0.2"
+  },
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows",
+        "server"
+      ],
+      "download_url": "https://github.com/CG-Nik/Ambrosia/releases/download/v7/Ambrosia.dll",
+      "sha256": "23a561b45ecd1c8d1c6f3ae6f6eb57e24ec30417ab0ee90c52bb4261f64bb0fa",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}
