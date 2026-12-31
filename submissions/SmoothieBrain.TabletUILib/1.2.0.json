@@ -1,0 +1,22 @@
+{
+  "manifest_version": 2,
+  "id": "SmoothieBrain.TabletUILib",
+  "name": "TabletUILib",
+  "version": "1.2.0",
+  "description": "Lets other mods add their own bubbles and pages to the player's tablet.",
+  "changelog": "Added pc updates + quest support\r\nUpdates: ServerToggle, ServerApp (Only for pc rn), Bubble icons, \r\nQuest: Currently only client side stuff.",
+  "parity_required": false,
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows",
+        "server"
+      ],
+      "download_url": "https://github.com/SmoothieBrain/TabletUILib/releases/download/v1.2.0/TabletUILib-PC.dll",
+      "sha256": "9326041b09cd52fd9cdffc9bfc702c2810b0501f80923ef63483d64913a4c150",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}
