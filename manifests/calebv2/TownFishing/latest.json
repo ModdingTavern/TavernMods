@@ -1,0 +1,42 @@
+{
+  "manifest_version": 2,
+  "id": "calebv2.TownFishing",
+  "name": "Town Fishing",
+  "version": "0.6.0",
+  "description": "VR fishing for A Township Tale with craftable rods, five fish species, cooking and configurable regional loot.",
+  "changelog": "## Lava fishing and a landing fix\n\n- **Lava fishing:** the same rod now works in the lava of the Cinderdeep mod, with its own catches and odds. Server owners can change the odds, loot and bite times, or turn it off, in `UserData/TownFishing/lava-fishing.json`. Without Cinderdeep, everything else works as before.\n- **Fixed:** a fish reeled in quickly to the bank could vanish as it landed. This affected water as well.\n\n## Upgrading\n\n**Update the server and all PC clients together**, then restart both. Keep your existing `UserData/TownFishing` folder. If you are coming from before 0.5.1, finish any Trail or Deepwater crafts first.\n\nChoose Combined for both sides, or download Client and Server separately. Requires MelonLoader 0.7.3 and SyncLib 1.1.1.\n\n**Need SyncLib?** Download [SyncLib-1.1.1-PC.zip](https://github.com/calebv2/TownFishing/releases/download/v0.6.0/SyncLib-1.1.1-PC.zip) and copy `Mods/SyncLib.dll` into your `Mods` folder. The same file works on servers. Use it for a Quest headset connected to a PC too. The Quest SyncLib does not work in the PC game.\n\nSyncLib 1.1.1 was made by calebv2, based on the original [SyncLib](https://github.com/MrDuckTheFifth/SyncLib) by MrDuckTheFifth.\n\n**On a standalone Quest, without a PC?** Use the separate [Quest download](https://github.com/calebv2/TownFishing/releases/tag/v0.6.0-quest).\n\nAll 200 regression checks and the offline fishing tests passed. Lava fishing has not been tried by real players in a headset yet.\n\n[Where to fish, species and night odds](https://github.com/calebv2/TownFishing/blob/main/docs/Fishing.md) | [Loot items by region](https://github.com/calebv2/TownFishing/blob/main/docs/Catch-Rates.md)\n\n## Assets\n\nThe custom models, textures and other original art are the property of calebv2, who also uses them in their own game. All rights reserved. They may not be extracted, reused, republished or sold without written permission. See [ASSETS.md](https://github.com/calebv2/TownFishing/blob/main/ASSETS.md).",
+  "parity_required": true,
+  "dependencies": {
+    "calebv2.ATT-Unity-Start-Guide": "0.1.0",
+    "TownshipHarbor.QuestShared": "1.0.0"
+  },
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows"
+      ],
+      "download_url": "https://github.com/calebv2/TownFishing/releases/download/v0.6.0/TownFishing-0.6.0-Client.zip",
+      "sha256": "376b02854c5f64d0b9d1d0e0685b7176b5085dd4e687f0ebe31c3694fff11bf0",
+      "package": "zip",
+      "library_dependencies": []
+    },
+    {
+      "targets": [
+        "server"
+      ],
+      "download_url": "https://github.com/calebv2/TownFishing/releases/download/v0.6.0/TownFishing-0.6.0-Server.zip",
+      "sha256": "8995375b03152979cf41b1947ef35061c02da4c67aafed2b22dcb42962338cf8",
+      "package": "zip",
+      "library_dependencies": []
+    },
+    {
+      "targets": [
+        "client_android"
+      ],
+      "download_url": "https://github.com/calebv2/TownFishing/releases/download/v0.6.0-quest/TownFishing-0.6.0-Quest.zip",
+      "sha256": "bf1ec738e4479d01bb0c4142f823cf500e771ade6fd8bad735dd3605bf4b9c19",
+      "package": "zip",
+      "library_dependencies": []
+    }
+  ]
+}
