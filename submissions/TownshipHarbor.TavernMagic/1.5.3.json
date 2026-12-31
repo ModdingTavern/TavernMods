@@ -1,0 +1,39 @@
+{
+  "manifest_version": 2,
+  "id": "TownshipHarbor.TavernMagic",
+  "name": "TavernMagic",
+  "version": "1.5.3",
+  "description": "Cast spells by voice or from a magic menu on your wrist wheel, with a grimoire and prestige ranks.",
+  "changelog": "Spells by voice or from the magic menu on your wrist wheel, a grimoire and prestige ranks. Take CookingLib too for holy water and potions. Needs a TavernMagic 1.5.1 server, sleeps on others.\n\nBy Shadow.",
+  "parity_required": false,
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_android"
+      ],
+      "download_url": "https://github.com/TownshipHarbor/TavernMagic/releases/download/v1.5.3/TavernMagic.Client.dll",
+      "sha256": "db76eda62ced0ce1af68f83478342ecc49da3172cdfd56d1ee3b47ee64f494f6",
+      "package": "dll",
+      "library_dependencies": []
+    },
+    {
+      "targets": [
+        "client_windows"
+      ],
+      "download_url": "https://github.com/TownshipHarbor/TavernMagic/releases/download/v1.5.3/TavernMagic.Client.PC.dll",
+      "sha256": "e64ba505b9baa940641e25a248880ea813f75262ae836dd42d511c3c0cce6cd3",
+      "package": "dll",
+      "library_dependencies": []
+    },
+    {
+      "targets": [
+        "server"
+      ],
+      "download_url": "https://github.com/TownshipHarbor/TavernMagic/releases/download/v1.5.3/TavernMagic.Server.dll",
+      "sha256": "64634277ee481003e5fede9a055b306b65bab972b8596ab28ec17d45db25a98f",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}
