@@ -1,0 +1,33 @@
+{
+  "manifest_version": 2,
+  "id": "Nyx12012.QuestPCContent",
+  "name": "QuestPCContent",
+  "version": "1.0.0",
+  "description": "Gives Quest players on a Quest-map server the PC content: trials, loot, full rewards and creatures.",
+  "changelog": "Gives Quest players on a Quest-map server the PC content: combat trials, Metal Bow and Spyglass loot, full reward pages, birch repair boxes, gems for alloys and full creature populations. Server: QuestPCContent.dll in Mods, on the Quest map with TavernLib 1.5.3 or newer. Quest players: QuestPCContent from the Download mods board. PC players: nothing.",
+  "parity_required": true,
+  "scenes": [
+    "quest"
+  ],
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "server"
+      ],
+      "download_url": "https://github.com/Nyx12012/QuestPCContent/releases/download/v1.0.0/QuestPCContent.dll",
+      "sha256": "73e4cb6af410ae286b29a541100a573c3caeab42efa09ce05fb61d92ce3f2857",
+      "package": "dll",
+      "library_dependencies": []
+    },
+    {
+      "targets": [
+        "client_android"
+      ],
+      "download_url": "https://github.com/Nyx12012/QuestPCContent/releases/download/v1.0.0/QuestPCContent.Quest.dll",
+      "sha256": "3790337af89c8a89b149685f23b18449d6c6bb1e4c575ac673243eedd23aa259",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}

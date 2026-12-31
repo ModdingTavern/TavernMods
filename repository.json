@@ -660,6 +660,25 @@
         ]
       }
     },
+    "Nyx12012.QuestPCContent": {
+      "1": {
+        "name": "QuestPCContent",
+        "author": "Nyx12012",
+        "description": "Gives Quest players on a Quest-map server the PC content: trials, loot, full rewards and creatures.",
+        "parity_required": true,
+        "targets": [
+          "client_android",
+          "server"
+        ],
+        "scenes": [
+          "quest"
+        ],
+        "changelog": "Gives Quest players on a Quest-map server the PC content: combat trials, Metal Bow and Spyglass loot, full reward pages, birch repair boxes, gems for alloys and full creature populations. Server: QuestPCContent.dll in Mods, on the Quest map with TavernLib 1.5.3 or newer. Quest players: QuestPCContent from the Download mods board. PC players: nothing.",
+        "versions": [
+          "1.0.0"
+        ]
+      }
+    },
     "Nyx12012.SpriggullVariants": {
       "0": {
         "name": "SpriggullVariants",
