@@ -1,0 +1,24 @@
+{
+  "manifest_version": 2,
+  "id": "CG-Nik.UnstuckButton",
+  "name": "Unstuck Button",
+  "version": "3.0.0",
+  "description": "A quick-access bubble that kills you on the spot, for when you're stuck.",
+  "changelog": "- Merged https://github.com/CG-Nik/UnstuckButton/pull/1 (VMan's PR)",
+  "parity_required": true,
+  "dependencies": {
+    "SmoothieBrain.TabletUILib": "1.2.0"
+  },
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows",
+        "server"
+      ],
+      "download_url": "https://github.com/CG-Nik/UnstuckButton/releases/download/v3/UnstuckButton.dll",
+      "sha256": "f3ef54533f8bdcc4c871ca1ed69ccd6e1a4d398f01dab34e1c090a5a9c4fb1ca",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}
