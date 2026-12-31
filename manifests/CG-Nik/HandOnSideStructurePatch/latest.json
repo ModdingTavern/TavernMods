@@ -1,0 +1,21 @@
+{
+  "manifest_version": 2,
+  "id": "CG-Nik.HandOnSideStructurePatch",
+  "name": "HandOnSideStructurePatch",
+  "version": "2.0.0",
+  "description": "Gives the Stinger skill the charge and hit sounds it's missing.",
+  "changelog": "- Changed the author name",
+  "parity_required": false,
+  "dependencies": {},
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows"
+      ],
+      "download_url": "https://github.com/CG-Nik/HandOnSideStructurePatch/releases/download/v2/HandOnSideStructurePatch.dll",
+      "sha256": "c5584d78584551d8407a43c12edb601d90e81961a89e65cfd70cf51c3e59821d",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}

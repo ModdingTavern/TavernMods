@@ -33,6 +33,22 @@
         ]
       }
     },
+    "CG-Nik.CGNiksCustomResources": {
+      "2": {
+        "name": "CGNiksCustomResources",
+        "author": "CG-Nik",
+        "description": "Adds glass and other resource items that mods can use in their recipes.",
+        "parity_required": true,
+        "targets": [
+          "client_windows",
+          "server"
+        ],
+        "changelog": "- Fixed an issue where Glass Sheets would stack with Glass Sheets of different materials\r\n- Removed the \"Stackable\" tag from Glass Sheets to match the tags that Metal Plates have",
+        "versions": [
+          "2.0.0"
+        ]
+      }
+    },
     "CG-Nik.CustomDistributionAPI": {
       "3": {
         "name": "CustomDistributionAPI",
@@ -136,6 +152,21 @@
         ]
       }
     },
+    "CG-Nik.HandOnSideStructurePatch": {
+      "2": {
+        "name": "HandOnSideStructurePatch",
+        "author": "CG-Nik",
+        "description": "Gives the Stinger skill the charge and hit sounds it's missing.",
+        "parity_required": false,
+        "targets": [
+          "client_windows"
+        ],
+        "changelog": "- Changed the author name",
+        "versions": [
+          "2.0.0"
+        ]
+      }
+    },
     "CG-Nik.MaterialDistributionAPI": {
       "2": {
         "name": "MaterialDistributionAPI",
@@ -177,6 +208,22 @@
         "changelog": "- Literally no changes, just had to rebuild for CustomRecipesAPI v11",
         "versions": [
           "7.0.0"
+        ]
+      }
+    },
+    "CG-Nik.StingerReadded": {
+      "10": {
+        "name": "StingerReadded",
+        "author": "CG-Nik",
+        "description": "Brings back Stinger, an unused melee skill, with a new skill that leads to it.",
+        "parity_required": true,
+        "targets": [
+          "client_windows",
+          "server"
+        ],
+        "changelog": "- Made the AssetBundle into an embedded resource, allowing only the .dll to need to be downloaded",
+        "versions": [
+          "10.0.0"
         ]
       }
     },
@@ -643,6 +690,21 @@
         ]
       }
     },
+    "Nyx12012.FixtureLib": {
+      "1": {
+        "name": "FixtureLib",
+        "author": "Nyx12012",
+        "description": "Lets mods and server owners place objects that spawn once in every world.",
+        "parity_required": true,
+        "targets": [
+          "server"
+        ],
+        "changelog": "Fixes a bug that could break chunk saves. Every server on 1.0.0 should update.",
+        "versions": [
+          "1.0.1"
+        ]
+      }
+    },
     "Nyx12012.QuestForest": {
       "1": {
         "name": "QuestForest",
@@ -713,6 +775,22 @@
         ]
       }
     },
+    "SmoothieBrain.TabletUILib": {
+      "1": {
+        "name": "TabletUILib",
+        "author": "SmoothieBrain",
+        "description": "Lets other mods add their own bubbles and pages to the player's tablet.",
+        "parity_required": false,
+        "targets": [
+          "client_windows",
+          "server"
+        ],
+        "changelog": "Added pc updates + quest support\r\nUpdates: ServerToggle, ServerApp (Only for pc rn), Bubble icons, \r\nQuest: Currently only client side stuff.",
+        "versions": [
+          "1.2.0"
+        ]
+      }
+    },
     "TheRavenSeb.More-Hydrated": {
       "1": {
         "name": "More Hydrated",
@@ -758,6 +836,23 @@
         "changelog": "Adds server commands to paste and delete structures in A Township Tale.",
         "versions": [
           "2.4.0"
+        ]
+      }
+    },
+    "TownshipHarbor.TavernMagic": {
+      "1": {
+        "name": "TavernMagic",
+        "author": "TownshipHarbor",
+        "description": "Cast spells by voice or from a magic menu on your wrist wheel, with a grimoire and prestige ranks.",
+        "parity_required": false,
+        "targets": [
+          "client_android",
+          "client_windows",
+          "server"
+        ],
+        "changelog": "Spells by voice or from the magic menu on your wrist wheel, a grimoire and prestige ranks. Take CookingLib too for holy water and potions. Needs a TavernMagic 1.5.1 server, sleeps on others.\n\nBy Shadow.",
+        "versions": [
+          "1.5.3"
         ]
       }
     },
@@ -829,6 +924,22 @@
         ],
         "versions": [
           "0.2.5"
+        ]
+      }
+    },
+    "calebv2.Skill-Tree-Pages": {
+      "0": {
+        "name": "Skill Tree Pages",
+        "author": "calebv2",
+        "description": "Raises the limit on learned skills, with pages on the shrines to fit them all.",
+        "parity_required": true,
+        "targets": [
+          "client_windows",
+          "server"
+        ],
+        "changelog": "Configurable skill limits, shrine paging, navigation panels, and controller feedback. Install RevampedSkills.dll on the server and every client, replacing the previous DLL, then restart. PC test build.",
+        "versions": [
+          "0.3.1"
         ]
       }
     },

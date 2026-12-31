@@ -1,0 +1,27 @@
+{
+  "manifest_version": 2,
+  "id": "CG-Nik.CGNiksCustomResources",
+  "name": "CGNiksCustomResources",
+  "version": "2.0.0",
+  "description": "Adds glass and other resource items that mods can use in their recipes.",
+  "changelog": "- Fixed an issue where Glass Sheets would stack with Glass Sheets of different materials\r\n- Removed the \"Stackable\" tag from Glass Sheets to match the tags that Metal Plates have",
+  "parity_required": true,
+  "dependencies": {
+    "Circl-NoE.ATTMateriaLib": "1.5.1",
+    "CG-Nik.CustomDistributionAPI": "4.0.0",
+    "calebv2.ATT-Unity-Start-Guide": "0.1.0",
+    "CG-Nik.CustomRecipesAPI": "14.0.0"
+  },
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows",
+        "server"
+      ],
+      "download_url": "https://github.com/CG-Nik/CGNiksCustomResources/releases/download/v2/CGNiksCustomResources.dll",
+      "sha256": "d756437e983f6a294fa972a12271dd3bb57c5a391123675680ed5e78ed84fcf9",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "manifest_version": 2,
+  "id": "CG-Nik.StingerReadded",
+  "name": "StingerReadded",
+  "version": "10.0.0",
+  "description": "Brings back Stinger, an unused melee skill, with a new skill that leads to it.",
+  "changelog": "- Made the AssetBundle into an embedded resource, allowing only the .dll to need to be downloaded",
+  "parity_required": true,
+  "dependencies": {
+    "CG-Nik.CustomSkillsAPI": "5.0.0"
+  },
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows",
+        "server"
+      ],
+      "download_url": "https://github.com/CG-Nik/StingerReadded/releases/download/v10/StingerReadded.dll",
+      "sha256": "39583a816c18ec89a047ac482df7a93068cadaa5499c93a2bdf2bfd2c9e43723",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}
