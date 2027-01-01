@@ -1,0 +1,32 @@
+{
+  "manifest_version": 2,
+  "id": "outdatedc.Outs-CustomQuickAccessBubbles",
+  "name": "Outs-CustomQuickAccessBubbles",
+  "version": "1.2.0",
+  "description": "Lets you edit the look of your quick access bubbles like the camera, leave, and social tablet bubbles individually or together.",
+  "changelog": "Added an option to hide bubbles. \r\n\r\nCurrently only hides \"parent\" bubbles. So if you wanted to hide the \"decrease height\" bubble, you cant. Only the \"height adjust\" bubble can be hidden and not the Increase/Decrease bubbles alone.",
+  "parity_required": false,
+  "dependencies": {
+    "SmoothieBrain.TabletUILib": "1.2.0"
+  },
+  "artifacts": [
+    {
+      "targets": [
+        "client_windows"
+      ],
+      "download_url": "https://github.com/outdatedc/Outs-CustomQuickAccessBubbles/releases/download/v1.2/CustomQuickAccessBubbles.dll",
+      "sha256": "a391166682ce287997a56688f61b68345ba81bdbcba8f02c5ef488a9eb3079df",
+      "package": "dll",
+      "library_dependencies": []
+    },
+    {
+      "targets": [
+        "client_android"
+      ],
+      "download_url": "https://github.com/outdatedc/Outs-CustomQuickAccessBubbles/releases/download/v1.2/CustomQuickAccessBubbles.Quest.dll",
+      "sha256": "1dc73bd5402c8661ce16701f9d4bfdbaef989965c6797b311d43c7032316f4af",
+      "package": "dll",
+      "library_dependencies": []
+    }
+  ]
+}
