@@ -2,9 +2,9 @@
   "manifest_version": 2,
   "id": "griffincoo9.Sheaths",
   "name": "Sheaths",
-  "version": "1.1.10",
+  "version": "1.1.14",
   "description": "sheaths for att",
-  "changelog": "The long sword's sheath now helps you, and sheaths have weight. On PC and Quest.\n\n- Long sword: while you hold its sheath in your hand, the tip only has to come near the opening, and the last part is pulled in for you. The other sheaths still only help in a slot.\n- Weight: sheaths trail your hand a little. Longer ones feel heavier, a sword inside makes them heavier, and a second hand makes them lighter.\n\nPC and server: put Sheaths.dll in the Mods folder.\nQuest: put Sheaths.dll in\n/sdcard/Android/data/com.Alta.ATownshipTale/files/MelonLoader/com.Alta.ATownshipTale/Mods/\n\nThe server needs the PC version, or there will be no sheaths. Everybody who joins needs the mod too.",
+  "changelog": "Quest: if you can't grab anything with Sheaths 1.1.7 to 1.1.13, use this one.\r\n\r\n- The Quest mod no longer hooks into every grab, which could keep hands from taking things.\r\n- Nobody can take a weapon out of your sheath: the server takes care of that now, with Sheaths 1.1.8 or newer on it.\r\n\r\nPC and server: nothing new, Sheaths.dll is the same file as in 1.1.13. It goes in the Mods folder.\r\nQuest: put Sheaths.quest.dll, just as it is, in\r\n/sdcard/Android/data/com.Alta.ATownshipTale/files/MelonLoader/com.Alta.ATownshipTale/Mods/\r\nIf an older Sheaths.dll is in that folder, delete it, so there is only one.\r\n\r\nThe server needs the PC version.",
   "parity_required": false,
   "scenes": [
     "normal",
@@ -17,8 +17,8 @@
         "client_windows",
         "server"
       ],
-      "download_url": "https://github.com/griffincoo9/Sheaths/releases/download/1.1.10/Sheaths.dll",
-      "sha256": "97f16b4abd07d5124a28f1f67f16c7cf799f3f596d148a223fb9868e65767833",
+      "download_url": "https://github.com/griffincoo9/Sheaths/releases/download/1.1.14/Sheaths.dll",
+      "sha256": "81997735d440d77428482c93e3a13713f3f28fed5f95459d0e96b0d86d836a05",
       "package": "dll",
       "library_dependencies": []
     },
@@ -26,8 +26,8 @@
       "targets": [
         "client_android"
       ],
-      "download_url": "https://github.com/griffincoo9/Sheaths/releases/download/1.1.10/Sheaths.quest.dll",
-      "sha256": "642d3c1a94ff8c485265f3a1f9da1c4cbb9f82e0ae7a97397220c38b7d417cd2",
+      "download_url": "https://github.com/griffincoo9/Sheaths/releases/download/1.1.14/Sheaths.quest.dll",
+      "sha256": "6930442f5feb10ed487f6272c32bddd8a70bd9403af9641a5a256a0607cfe807",
       "package": "dll",
       "library_dependencies": []
     }

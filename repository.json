@@ -953,12 +953,13 @@
           "normal",
           "quest"
         ],
-        "changelog": "wings fixed\r\nserver crashing fixed (i think)\r\nmap icons fixed",
+        "changelog": "fixed moulds\ningots are more distinct\n1 of the shrines no longer intersects with the mines\nadded some content from the backlog",
         "versions": [
           "1.0.0",
           "1.0.1",
           "1.0.2",
-          "1.1.0"
+          "1.1.0",
+          "1.2.0"
         ]
       }
     },
@@ -1080,9 +1081,10 @@
           "normal",
           "quest"
         ],
-        "changelog": "The long sword's sheath now helps you, and sheaths have weight. On PC and Quest.\n\n- Long sword: while you hold its sheath in your hand, the tip only has to come near the opening, and the last part is pulled in for you. The other sheaths still only help in a slot.\n- Weight: sheaths trail your hand a little. Longer ones feel heavier, a sword inside makes them heavier, and a second hand makes them lighter.\n\nPC and server: put Sheaths.dll in the Mods folder.\nQuest: put Sheaths.dll in\n/sdcard/Android/data/com.Alta.ATownshipTale/files/MelonLoader/com.Alta.ATownshipTale/Mods/\n\nThe server needs the PC version, or there will be no sheaths. Everybody who joins needs the mod too.",
+        "changelog": "Quest: if you can't grab anything with Sheaths 1.1.7 to 1.1.13, use this one.\r\n\r\n- The Quest mod no longer hooks into every grab, which could keep hands from taking things.\r\n- Nobody can take a weapon out of your sheath: the server takes care of that now, with Sheaths 1.1.8 or newer on it.\r\n\r\nPC and server: nothing new, Sheaths.dll is the same file as in 1.1.13. It goes in the Mods folder.\r\nQuest: put Sheaths.quest.dll, just as it is, in\r\n/sdcard/Android/data/com.Alta.ATownshipTale/files/MelonLoader/com.Alta.ATownshipTale/Mods/\r\nIf an older Sheaths.dll is in that folder, delete it, so there is only one.\r\n\r\nThe server needs the PC version.",
         "versions": [
-          "1.1.10"
+          "1.1.10",
+          "1.1.14"
         ]
       }
     }
