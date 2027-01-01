@@ -2,9 +2,8 @@
   "manifest_version": 2,
   "id": "Treble66.ATT-Tales-Untold",
   "name": "ATT-Tales-Untold",
-  "version": "1.2.0",
+  "version": "1.2.2",
   "description": "add tons of new mechanics and enemies/bosses",
-  "changelog": "fixed moulds\ningots are more distinct\n1 of the shrines no longer intersects with the mines\nadded some content from the backlog",
   "parity_required": false,
   "scenes": [
     "normal",
@@ -18,8 +17,8 @@
         "server",
         "client_android"
       ],
-      "download_url": "https://github.com/Treble66/ATT-Tales-Untold/releases/download/1.2.0/TalesUntold.dll",
-      "sha256": "61b007e32c8476c41a4611de3646eebfb2717ad9ffe7c8bd283c289b5631f523",
+      "download_url": "https://github.com/Treble66/ATT-Tales-Untold/releases/download/1.2.2/TalesUntold.dll",
+      "sha256": "5797a21f58f73ad3f90275e59d4fc9eda8332733d14e77202950ef0df153a18c",
       "package": "dll",
       "library_dependencies": []
     }

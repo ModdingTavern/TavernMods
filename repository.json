@@ -953,13 +953,13 @@
           "normal",
           "quest"
         ],
-        "changelog": "fixed moulds\ningots are more distinct\n1 of the shrines no longer intersects with the mines\nadded some content from the backlog",
         "versions": [
           "1.0.0",
           "1.0.1",
           "1.0.2",
           "1.1.0",
-          "1.2.0"
+          "1.2.0",
+          "1.2.2"
         ]
       }
     },
@@ -1085,6 +1085,22 @@
         "versions": [
           "1.1.10",
           "1.1.14"
+        ]
+      }
+    },
+    "outdatedc.Outs-CustomQuickAccessBubbles": {
+      "1": {
+        "name": "Outs-CustomQuickAccessBubbles",
+        "author": "outdatedc",
+        "description": "Lets you edit the look of your quick access bubbles like the camera, leave, and social tablet bubbles individually or together.",
+        "parity_required": false,
+        "targets": [
+          "client_android",
+          "client_windows"
+        ],
+        "changelog": "Added an option to hide bubbles. \r\n\r\nCurrently only hides \"parent\" bubbles. So if you wanted to hide the \"decrease height\" bubble, you cant. Only the \"height adjust\" bubble can be hidden and not the Increase/Decrease bubbles alone.",
+        "versions": [
+          "1.2.0"
         ]
       }
     }
