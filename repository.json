@@ -248,15 +248,16 @@
       "10": {
         "name": "StingerReadded",
         "author": "CG-Nik",
-        "description": "Brings back Stinger, an unused melee skill, with a new skill that leads to it.",
+        "description": "A mod for A Township Tale that adds the unused Stinger skill to the Warrior Shrine's skill tree.",
         "parity_required": true,
         "targets": [
           "client_windows",
           "server"
         ],
-        "changelog": "- Made the AssetBundle into an embedded resource, allowing only the .dll to need to be downloaded",
+        "changelog": "This release still uses v10 off of Github, and only exists to fix an issue with the upload to the mod manager\n- Added HandOnSideStructurePatch as a dependency for the mod manager",
         "versions": [
-          "10.0.0"
+          "10.0.0",
+          "10.0.1"
         ]
       }
     },
