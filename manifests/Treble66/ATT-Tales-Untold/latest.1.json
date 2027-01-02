@@ -2,9 +2,9 @@
   "manifest_version": 2,
   "id": "Treble66.ATT-Tales-Untold",
   "name": "ATT-Tales-Untold",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "description": "add tons of new mechanics and enemies/bosses",
-  "changelog": "hopefully fixed grabbing issue\r\nfix for missing chests and objects\r\nadded a toggle for low quality caves to help with performance",
+  "changelog": "fixed the bounty board\r\nfixed crab boss invisibliity\r\ntidewatch televator fixed\r\nquest memory and viewdistance fixed\r\nmine portal load time sped up\r\nupdated admin bubble",
   "parity_required": false,
   "scenes": [
     "normal",
@@ -15,11 +15,19 @@
     {
       "targets": [
         "client_windows",
-        "server",
+        "server"
+      ],
+      "download_url": "https://github.com/Treble66/ATT-Tales-Untold/releases/download/1.2.4/TalesUntold.dll",
+      "sha256": "5481b9ed3936c2f73d2d149e201d061edc15fc08913a7149dc9c79013d983dec",
+      "package": "dll",
+      "library_dependencies": []
+    },
+    {
+      "targets": [
         "client_android"
       ],
-      "download_url": "https://github.com/Treble66/ATT-Tales-Untold/releases/download/1.2.3/TalesUntold.dll",
-      "sha256": "4afd0a52ee7fb3b012ab80972a7adffe00c175cc0c325681de00e8efb7091e45",
+      "download_url": "https://github.com/Treble66/ATT-Tales-Untold/releases/download/1.2.4_quest_board/TalesUntold.dll",
+      "sha256": "5481b9ed3936c2f73d2d149e201d061edc15fc08913a7149dc9c79013d983dec",
       "package": "dll",
       "library_dependencies": []
     }

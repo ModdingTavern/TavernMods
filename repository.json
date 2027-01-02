@@ -954,7 +954,7 @@
           "normal",
           "quest"
         ],
-        "changelog": "hopefully fixed grabbing issue\r\nfix for missing chests and objects\r\nadded a toggle for low quality caves to help with performance",
+        "changelog": "fixed the bounty board\r\nfixed crab boss invisibliity\r\ntidewatch televator fixed\r\nquest memory and viewdistance fixed\r\nmine portal load time sped up\r\nupdated admin bubble",
         "versions": [
           "1.0.0",
           "1.0.1",
@@ -962,7 +962,8 @@
           "1.1.0",
           "1.2.0",
           "1.2.2",
-          "1.2.3"
+          "1.2.3",
+          "1.2.4"
         ]
       }
     },
