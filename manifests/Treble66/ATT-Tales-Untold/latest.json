@@ -2,8 +2,9 @@
   "manifest_version": 2,
   "id": "Treble66.ATT-Tales-Untold",
   "name": "ATT-Tales-Untold",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "description": "add tons of new mechanics and enemies/bosses",
+  "changelog": "hopefully fixed grabbing issue\r\nfix for missing chests and objects\r\nadded a toggle for low quality caves to help with performance",
   "parity_required": false,
   "scenes": [
     "normal",
@@ -17,8 +18,8 @@
         "server",
         "client_android"
       ],
-      "download_url": "https://github.com/Treble66/ATT-Tales-Untold/releases/download/1.2.2/TalesUntold.dll",
-      "sha256": "5797a21f58f73ad3f90275e59d4fc9eda8332733d14e77202950ef0df153a18c",
+      "download_url": "https://github.com/Treble66/ATT-Tales-Untold/releases/download/1.2.3/TalesUntold.dll",
+      "sha256": "4afd0a52ee7fb3b012ab80972a7adffe00c175cc0c325681de00e8efb7091e45",
       "package": "dll",
       "library_dependencies": []
     }
