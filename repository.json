@@ -693,22 +693,6 @@
         ]
       }
     },
-    "ModdingTavern.TavernVoice": {
-      "2": {
-        "name": "Concentus",
-        "author": "ModdingTavern",
-        "description": "a lib mod for tavern voice",
-        "parity_required": true,
-        "targets": [
-          "client_windows",
-          "server"
-        ],
-        "changelog": "Install on the server and on every player's PC: TavernVoice.dll goes in Mods, Concentus.dll goes in UserLibs. Remove CircuitsVoiceChat*.dll from Mods first. Servers: players still on Circuit's Voice Chat can now talk with TavernVoice players, through the game connection, so a server can switch before all its players have. tavernvoice cvc off turns it off. Players on 2.0.2 need nothing new.",
-        "versions": [
-          "2.0.3"
-        ]
-      }
-    },
     "MrDuckTheFifth.Audible": {
       "1": {
         "name": "Audible",
@@ -1137,6 +1121,11 @@
     "Nyx12012.TavernEssentials": {
       "by": "ModdingTavern.TavernEssentials",
       "note": "Moved to the Modding Tavern organisation. Same mod."
+    }
+  },
+  "withdrawn": {
+    "ModdingTavern.TavernVoice": {
+      "2.0.3": "broke it"
     }
   }
 }
